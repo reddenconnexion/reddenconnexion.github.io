@@ -56,6 +56,15 @@ h2 {
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.02em;
+}
+/* L'ombre portée n'a de sens que pour les titres clairs posés sur la bâche
+   sombre ; sur les cartes blanches (conseils, réalisations, vignettes) elle
+   rendait le texte illisible. */
+section > h2, section > .container > h2, .section-wrap:not(.bg-light) > h2,
+.showcase-heading h2, .why-us h2, .gallery h2, .faq h2,
+.testimonials h2, .zone h2, #services h2, #contact h2, .diagnostic h2,
+.related > h2, .case-section > h2,
+.contact-cta h2, .cta-block h2, .cta-section h2 {
     text-shadow: 0 4px 0 rgba(0, 0, 0, 0.55);
 }
 h3 { font-weight: 800; }
