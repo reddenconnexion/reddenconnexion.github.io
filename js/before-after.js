@@ -17,6 +17,12 @@
  *
  * window.RDCBeforeAfter.create(src, alt) fabrique un comparateur à la volée :
  * le carrousel de la page d'accueil s'en sert pour la photo agrandie.
+ *
+ * Avec l'attribut data-ba-reveal, le bloc démarre sur la photo « avant » et
+ * découvre la photo « après » jusqu'au milieu la première fois qu'il apparaît
+ * à l'écran (balayage d'environ 1,4 s). Sinon, la poignée fait un petit
+ * va-et-vient d'invite. Rien ne bouge si le visiteur a demandé « réduire les
+ * animations ».
  */
 (function () {
   'use strict';
@@ -145,24 +151,41 @@
       event.stopPropagation();
     });
 
-    setPosition(50);
+    var animated = 'IntersectionObserver' in window && !prefersReducedMotion();
+    var reveal = animated && el.hasAttribute('data-ba-reveal');
 
-    // Invite : petit va-et-vient de la poignée la première fois que le bloc est visible
-    if ('IntersectionObserver' in window && !prefersReducedMotion()) {
+    // Mode « révélation » : on part de la photo « avant » entière
+    setPosition(reveal ? 100 : 50);
+
+    // Animation jouée la première fois que le bloc est visible :
+    //  - révélation : balayage de « avant » (100 %) jusqu'au milieu (50 %)
+    //  - sinon      : petit va-et-vient d'invite de la poignée
+    if (animated) {
       var observer = new IntersectionObserver(function (entries) {
         if (!entries[0].isIntersecting) return;
         observer.disconnect();
         var start = null;
-        var duration = 1400;
+        var hold = reveal ? 250 : 0;        // courte pause sur la photo « avant »
+        var duration = reveal ? 1150 : 1400;
+        function ease(t) {
+          // easeInOutCubic
+          return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        }
         function frame(now) {
           if (touched) return;
           if (start === null) start = now;
-          var t = Math.min(1, (now - start) / duration);
-          setPosition(50 - 14 * Math.sin(t * 2 * Math.PI));
+          var elapsed = now - start - hold;
+          if (elapsed < 0) { window.requestAnimationFrame(frame); return; }
+          var t = Math.min(1, elapsed / duration);
+          if (reveal) {
+            setPosition(100 - 50 * ease(t));
+          } else {
+            setPosition(50 - 14 * Math.sin(t * 2 * Math.PI));
+          }
           if (t < 1) window.requestAnimationFrame(frame);
         }
         window.requestAnimationFrame(frame);
-      }, { threshold: 0.6 });
+      }, { threshold: reveal ? 0.4 : 0.6 });
       observer.observe(el);
     }
   }

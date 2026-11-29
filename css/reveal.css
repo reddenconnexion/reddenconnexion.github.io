@@ -1,0 +1,35 @@
+/*
+ * Révélation progressive au défilement
+ * ------------------------------------
+ * Les blocs de contenu (cartes, étapes, titres de section…) apparaissent en
+ * douceur quand ils entrent dans l'écran. Le script js/reveal.js choisit les
+ * blocs, leur donne la classe .rdc-reveal puis .is-revealed quand ils sont
+ * visibles, et décale légèrement les blocs voisins (--reveal-delay).
+ *
+ * Sans JavaScript, rien n'est masqué : la classe html.js-reveal n'existe pas.
+ * Si le visiteur a demandé « réduire les animations », tout reste fixe.
+ */
+
+/* Masquage instantané (pas de fondu sortant quand la classe est posée) */
+html.js-reveal .rdc-reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    will-change: opacity, transform;
+}
+
+/* La transition n'est déclarée que sur l'état révélé : seule l'apparition est animée */
+html.js-reveal .rdc-reveal.is-revealed {
+    opacity: 1;
+    transform: none;
+    transition:
+        opacity 0.55s ease-out var(--reveal-delay, 0s),
+        transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) var(--reveal-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.js-reveal .rdc-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
