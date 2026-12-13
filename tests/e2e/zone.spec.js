@@ -41,7 +41,7 @@ test.describe('Zone d\'intervention', () => {
     test('chaque commune affiche son nom, son temps et mène à sa page', async ({ page }) => {
         const row = page.locator('.zone-depart[data-ville="Coutras"]');
         await expect(row.locator('.zone-depart-nom')).toHaveText('Coutras');
-        await expect(row.locator('.zone-depart-temps')).toHaveText('8 min');
+        await expect(row.locator('.zone-depart-temps')).toHaveText('12 min');
         await expect(row.locator('a')).toHaveAttribute('href', 'depannage-electrique-coutras.html');
     });
 

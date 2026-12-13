@@ -3545,14 +3545,6 @@
                             </a>
                             <button type="button" class="zone-voir" aria-label="Voir Abzac sur la carte" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></button>
                         </li>
-                        <li class="zone-depart" data-minutes="8" data-ville="Coutras">
-                            <a href="depannage-electrique-coutras.html" class="zone-depart-lien">
-                                <span class="zone-depart-nom">Coutras</span>
-                                <span class="zone-depart-temps">8 min</span>
-                                <span class="zone-jauge" aria-hidden="true"><span style="width: 18%"></span></span>
-                            </a>
-                            <button type="button" class="zone-voir" aria-label="Voir Coutras sur la carte" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></button>
-                        </li>
                         <li class="zone-depart" data-minutes="8" data-ville="Les Peintures">
                             <a href="depannage-electrique-les-peintures.html" class="zone-depart-lien">
                                 <span class="zone-depart-nom">Les Peintures</span>
@@ -3568,6 +3560,14 @@
                                 <span class="zone-jauge" aria-hidden="true"><span style="width: 22%"></span></span>
                             </a>
                             <button type="button" class="zone-voir" aria-label="Voir Les Églisottes sur la carte" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></button>
+                        </li>
+                        <li class="zone-depart" data-minutes="12" data-ville="Coutras">
+                            <a href="depannage-electrique-coutras.html" class="zone-depart-lien">
+                                <span class="zone-depart-nom">Coutras</span>
+                                <span class="zone-depart-temps">12 min</span>
+                                <span class="zone-jauge" aria-hidden="true"><span style="width: 27%"></span></span>
+                            </a>
+                            <button type="button" class="zone-voir" aria-label="Voir Coutras sur la carte" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></button>
                         </li>
                         <li class="zone-depart" data-minutes="12" data-ville="Guîtres">
                             <a href="depannage-electrique-guitres.html" class="zone-depart-lien">
@@ -4386,7 +4386,7 @@
         // photo  = visuel d'un chantier réalisé là-bas (ou photo générique sinon)
         // caption = courte description du contexte affichée en overlay sur la photo
         const RDC_CITIES = [
-            { name: 'Coutras',                coords: [45.0406, -0.1314], drive: 8,  page: 'depannage-electrique-coutras.html',                photo: 'tableauhallescoutras.webp',                       caption: 'Tableau Halles · réf.' },
+            { name: 'Coutras',                coords: [45.0406, -0.1314], drive: 12, page: 'depannage-electrique-coutras.html',                photo: 'tableauhallescoutras.webp',                       caption: 'Tableau Halles · réf.' },
             { name: 'Saint-Seurin-sur-l\'Isle', coords: [45.0119, 0.0011], drive: 6, page: 'depannage-electrique-saint-seurin-sur-lisle.html',  photo: 'installationpro.webp',                            caption: 'Voisin direct' },
             { name: 'Abzac',                  coords: [45.0231, -0.1433], drive: 7,  page: 'depannage-electrique-abzac.html',                  photo: 'boitier4prises.webp',                             caption: 'Bâtiments agricoles · pavillons' },
             { name: 'Les Églisottes',         coords: [45.0886, -0.0964], drive: 10, page: 'depannage-electrique-les-eglisottes.html',         photo: 'installationpro.webp',                            caption: 'La Double · habitat dispersé' },
