@@ -5,6 +5,14 @@
     var EXPIRY_MS = 365 * 24 * 60 * 60 * 1000;
     var METRICOOL_HASH = 'affa10a962c067911ee9714e88faa737';
     var metricoolLoaded = false;
+
+    // Les traceurs ne tournent que sur le vrai site : les tests automatiques
+    // (localhost) ne doivent pas être comptés comme des visites.
+    function isProductionSite() {
+        var host = window.location.hostname;
+        return host === 'reddenconnexion.fr' || host === 'www.reddenconnexion.fr';
+    }
+
     // Identifiant de mesure Google Analytics 4 (format G-XXXXXXXXXX).
     // Laisser vide tant qu'il n'est pas renseigné : rien n'est chargé.
     var GA_MEASUREMENT_ID = 'G-46P4M2E9YT';
@@ -12,10 +20,7 @@
 
     function loadGoogleAnalytics() {
         if (gaLoaded || !/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID)) return;
-        // Uniquement sur le vrai site : les tests automatiques (localhost)
-        // ne doivent pas être comptés comme des visites.
-        var host = window.location.hostname;
-        if (host !== 'reddenconnexion.fr' && host !== 'www.reddenconnexion.fr') return;
+        if (!isProductionSite()) return;
         gaLoaded = true;
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () { window.dataLayer.push(arguments); };
@@ -33,7 +38,7 @@
     }
 
     function loadMetricool() {
-        if (metricoolLoaded) return;
+        if (metricoolLoaded || !isProductionSite()) return;
         metricoolLoaded = true;
         var s = document.createElement('script');
         s.type = 'text/javascript';
