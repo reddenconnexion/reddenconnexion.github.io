@@ -12,6 +12,10 @@
 
     function loadGoogleAnalytics() {
         if (gaLoaded || !/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID)) return;
+        // Uniquement sur le vrai site : les tests automatiques (localhost)
+        // ne doivent pas être comptés comme des visites.
+        var host = window.location.hostname;
+        if (host !== 'reddenconnexion.fr' && host !== 'www.reddenconnexion.fr') return;
         gaLoaded = true;
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () { window.dataLayer.push(arguments); };
