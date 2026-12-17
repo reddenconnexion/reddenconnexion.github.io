@@ -13,15 +13,10 @@
  * (dépannage par commune, rénovation, installations, tarifs).
  */
 
-/* Police des numéros (déjà chargée sur la page d'accueil ; déclarée ici pour
-   les autres pages). Fichier auto-hébergé : aucun appel à un serveur tiers. */
-@font-face {
-    font-family: 'Orbitron';
-    font-style: normal;
-    font-weight: 700 900;
-    font-display: swap;
-    src: url('/fonts/orbitron-latin.woff2') format('woff2');
-}
+/* Police des numéros (celle de la bâche). Fichier auto-hébergé : aucun appel
+   à un serveur tiers. */
+@font-face { font-family: 'Fira Sans Condensed'; font-style: normal; font-weight: 800; font-display: swap; src: url('/fonts/fira-sans-condensed-800.woff2') format('woff2'); }
+@font-face { font-family: 'Fira Sans Condensed'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/fira-sans-condensed-900.woff2') format('woff2'); }
 
 .faq-container {
     max-width: 860px;
@@ -186,7 +181,8 @@
     flex-shrink: 0;
     min-width: 2ch;
     color: #c40000;
-    font-family: 'Orbitron', 'Segoe UI', sans-serif;
+    font-family: 'Fira Sans Condensed', 'Arial Narrow', 'Segoe UI', sans-serif;
+    font-variant-numeric: tabular-nums;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.04em;
