@@ -7,7 +7,7 @@
     var metricoolLoaded = false;
     // Identifiant de mesure Google Analytics 4 (format G-XXXXXXXXXX).
     // Laisser vide tant qu'il n'est pas renseigné : rien n'est chargé.
-    var GA_MEASUREMENT_ID = '';
+    var GA_MEASUREMENT_ID = 'G-46P4M2E9YT';
     var gaLoaded = false;
 
     function loadGoogleAnalytics() {
