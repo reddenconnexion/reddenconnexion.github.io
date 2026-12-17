@@ -9,6 +9,10 @@
  * Sans JavaScript, les valeurs finales et les bargraphes pleins sont affichés.
  */
 
+/* Police des chiffres (celle de la bâche), auto-hébergée : aucun appel à un serveur tiers. */
+@font-face { font-family: 'Fira Sans Condensed'; font-style: normal; font-weight: 800; font-display: swap; src: url('/fonts/fira-sans-condensed-800.woff2') format('woff2'); }
+@font-face { font-family: 'Fira Sans Condensed'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/fira-sans-condensed-900.woff2') format('woff2'); }
+
 .why-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -49,7 +53,8 @@
 
 .why-valeur {
     color: #ff3333;
-    font-family: 'Orbitron', 'Segoe UI', sans-serif;
+    font-family: 'Fira Sans Condensed', 'Arial Narrow', 'Segoe UI', sans-serif;
+    font-variant-numeric: tabular-nums;
     font-size: 2.2rem;
     font-weight: 900;
     line-height: 1;
