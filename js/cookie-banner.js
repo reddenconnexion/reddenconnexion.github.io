@@ -5,6 +5,28 @@
     var EXPIRY_MS = 365 * 24 * 60 * 60 * 1000;
     var METRICOOL_HASH = 'affa10a962c067911ee9714e88faa737';
     var metricoolLoaded = false;
+    // Identifiant de mesure Google Analytics 4 (format G-XXXXXXXXXX).
+    // Laisser vide tant qu'il n'est pas renseigné : rien n'est chargé.
+    var GA_MEASUREMENT_ID = '';
+    var gaLoaded = false;
+
+    function loadGoogleAnalytics() {
+        if (gaLoaded || !/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID)) return;
+        gaLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', GA_MEASUREMENT_ID);
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+        (document.head || document.getElementsByTagName('head')[0]).appendChild(s);
+    }
+
+    function loadAnalytics() {
+        loadMetricool();
+        loadGoogleAnalytics();
+    }
 
     function loadMetricool() {
         if (metricoolLoaded) return;
@@ -110,12 +132,12 @@
             + '<span class="rdc-cb-long">'
             + 'Ce site utilise des cookies techniques nécessaires à son fonctionnement. '
             + 'La miniature de ma vidéo YouTube et la carte interactive (OpenStreetMap) chargent du contenu depuis des serveurs tiers. '
-            + 'Avec votre accord, j’utilise aussi <strong>Metricool</strong> pour mesurer l’audience du site (statistiques anonymisées). '
+            + 'Avec votre accord, j’utilise aussi <strong>Metricool</strong> et <strong>Google Analytics</strong> pour mesurer l’audience du site (statistiques anonymisées). '
             + 'Aucun cookie publicitaire n’est utilisé. '
             + '</span>'
             // Version courte affichée sur mobile : le bandeau ne doit pas masquer le bouton d'appel
             + '<span class="rdc-cb-short">'
-            + 'Mesure d’audience (Metricool) avec votre accord. Vidéo et carte chargées depuis des serveurs tiers. Aucune publicité. '
+            + 'Mesure d’audience (Metricool, Google Analytics) avec votre accord. Vidéo et carte chargées depuis des serveurs tiers. Aucune publicité. '
             + '</span>'
             + '<a href="/confidentialite.html">En savoir plus</a>.';
 
@@ -155,7 +177,7 @@
     function init() {
         var existing = readConsent();
         if (existing === 'accept') {
-            loadMetricool();
+            loadAnalytics();
             return;
         }
         if (existing === 'refuse') return;
@@ -166,7 +188,7 @@
 
         built.accept.addEventListener('click', function () {
             writeConsent('accept');
-            loadMetricool();
+            loadAnalytics();
             dismiss(built.banner);
         });
 
