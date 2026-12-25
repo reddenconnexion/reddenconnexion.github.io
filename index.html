@@ -2489,8 +2489,8 @@
             position: relative;
             flex: 0 0 auto;
             width: 280px;
-            height: 160px;
-            border-radius: 18px;
+            height: 210px; /* 4:3 : convient aux photos prises en hauteur */
+            border-radius: 16px;
             overflow: hidden;
             display: flex;
             flex-direction: column;
@@ -2508,32 +2508,79 @@
             display: block;
         }
 
+        /* Étiquette courte posée sur chaque photo */
+        .showcase-tile .tile-tag {
+            position: absolute;
+            left: 10px;
+            bottom: 10px;
+            max-width: calc(100% - 20px);
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(18, 14, 13, 0.78);
+            color: #fff;
+            font-size: 0.78rem;
+            font-weight: 600;
+            line-height: 1.35;
+            white-space: nowrap;
+            pointer-events: none; /* le clic passe à la photo */
+        }
+
+        /* Montage avant/après : on n'affiche que les deux photos, sans le titre
+           ni les marges blanches (même gabarit que css/before-after.css) */
+        .showcase-tile.avant-apres { width: 345px; }
+        .showcase-tile.avant-apres img {
+            inset: auto;
+            top: 50%;
+            left: 50%;
+            width: auto;
+            height: 118.3%;
+            max-width: none;
+            aspect-ratio: 3 / 2;
+            transform: translate(-50%, -52.5%);
+        }
+        .showcase-tile.avant-apres::before,
+        .showcase-tile.avant-apres::after {
+            position: absolute;
+            top: 10px;
+            z-index: 1;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            line-height: 1.5;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            pointer-events: none;
+        }
+        .showcase-tile.avant-apres::before { content: "Avant"; left: 10px; background: rgba(18, 14, 13, 0.78); color: #fff; }
+        .showcase-tile.avant-apres::after  { content: "Après"; right: 10px; background: #fff; color: #1a1a1a; }
+
         .showcase-tile.text .tile-icon {
-            font-size: 1.6rem;
-            line-height: 1;
+            line-height: 0;
             margin-bottom: auto;
         }
+        .showcase-tile.text .tile-icon svg { width: 34px; height: 34px; }
 
         .showcase-tile.text .tile-label {
             font-weight: 700;
-            font-size: 1.05rem;
-            line-height: 1.3;
+            font-size: 1.2rem;
+            line-height: 1.25;
         }
 
-        .showcase-tile.tile-red    { background: #ff3333; color: #fff; }
+        .showcase-tile.tile-red    { background: #d3201f; color: #fff; }
         .showcase-tile.tile-dark   { background: #1a1a1a; color: #fff; }
-        .showcase-tile.tile-light  { background: #eaf1f8; color: #142033; }
-        .showcase-tile.tile-white  { background: #ffffff; color: #1a1a1a; border: 1px solid #ececec; }
 
         @media (max-width: 640px) {
             .showcase-tile {
-                width: 200px;
-                height: 130px;
+                width: 208px;
+                height: 156px;
                 padding: 0.9rem 1rem;
                 border-radius: 14px;
             }
-            .showcase-tile.text .tile-icon { font-size: 1.3rem; }
-            .showcase-tile.text .tile-label { font-size: 0.9rem; }
+            .showcase-tile.avant-apres { width: 256px; }
+            .showcase-tile.text .tile-icon svg { width: 28px; height: 28px; }
+            .showcase-tile.text .tile-label { font-size: 1rem; }
+            .showcase-tile .tile-tag { left: 8px; bottom: 8px; font-size: 0.72rem; }
             .showcase-row { gap: 0.7rem; animation-duration: 55s; }
             .showcase-row.reverse { animation-duration: 65s; }
             .showcase-row.slow { animation-duration: 80s; }
@@ -2815,18 +2862,22 @@
                  (Rangée 1, 2 ou 3), entre deux tuiles existantes, en pointant
                  vers le fichier .webp :
 
-                 <div class="showcase-tile" role="listitem"><img src="VOTRE-IMAGE.webp" alt="Description du chantier" loading="lazy" decoding="async" width="280" height="160"></div>
+                 <div class="showcase-tile" role="listitem"><img src="VOTRE-IMAGE.webp" alt="Description du chantier" loading="lazy" decoding="async" width="280" height="210"><span class="tile-tag" aria-hidden="true">Étiquette courte</span></div>
 
               3. Remplacez VOTRE-IMAGE.webp par le nom de votre fichier (même nom
                  que la photo déposée, mais avec l'extension .webp) et adaptez le
-                 texte du alt (utile pour Google).
+                 texte du alt (utile pour Google). « Étiquette courte » est
+                 le petit texte affiché sur la photo (2 ou 3 mots).
+              4. Sujet mal cadré (photo prise en hauteur) ? Ajoutez dans <img> :
+                 style="object-position: 50% 30%" (0% = haut, 100% = bas).
 
               PHOTO « AVANT / APRÈS » (montage Artisan Facile : titre en haut,
               avant à gauche, après à droite) : ajoutez data-avant-apres dans la
-              balise <img>. Au clic, la photo s'ouvre alors avec le curseur de
+              balise <img> ET la classe avant-apres sur la tuile, qui masque le
+              titre blanc du montage. Au clic, la photo s'ouvre alors avec le curseur de
               comparaison à faire glisser (voir js/before-after.js) :
 
-                 <img src="VOTRE-IMAGE.webp" data-avant-apres alt="Avant/après : …" …>
+                 <div class="showcase-tile avant-apres" role="listitem"><img src="VOTRE-IMAGE.webp" data-avant-apres alt="Avant/après : …" …>…</div>
 
               C'EST TOUT : le défilement en boucle se duplique automatiquement,
               vous n'avez plus rien d'autre à faire (voir js/showcase.js).
@@ -2838,87 +2889,113 @@
 
                 <!-- ▼▼▼ COLLEZ VOTRE NOUVELLE PHOTO DE CHANTIER JUSTE EN DESSOUS DE CETTE LIGNE ▼▼▼ -->
                 <!-- Modèle à copier (remplacez le nom du fichier et le texte alt) :
-                <div class="showcase-tile" role="listitem"><img src="VOTRE-IMAGE.webp" alt="Description du chantier" loading="lazy" decoding="async" width="280" height="160"></div>
+                <div class="showcase-tile" role="listitem"><img src="VOTRE-IMAGE.webp" alt="Description du chantier" loading="lazy" decoding="async" width="280" height="210"><span class="tile-tag" aria-hidden="true">Étiquette courte</span></div>
                 -->
-                <div class="showcase-tile" role="listitem"><img src="avant-apres-remplacement-tableau-porte-fusibles-porcelaine.webp" data-avant-apres alt="Avant/après : remplacement d'un ancien tableau à porte-fusibles en porcelaine par un tableau électrique neuf" data-legende="Avant / après : anciens porte-fusibles en porcelaine remplacés par un tableau neuf aux normes NF C 15-100" loading="lazy" decoding="async" width="280" height="160"></div>
-                <div class="showcase-tile" role="listitem"><img src="avant-apres-remplacement-tableau-electrique-carsac-de-gurson.webp" data-avant-apres alt="Avant/après : remplacement d'un ancien tableau électrique Hager par un tableau neuf à Carsac-de-Gurson" data-legende="Avant / après à Carsac-de-Gurson : ancien tableau remplacé par un tableau électrique neuf, câblage remis en ordre dans un coffret fermé" loading="lazy" decoding="async" width="280" height="160"></div>
+                <div class="showcase-tile avant-apres" role="listitem">
+                    <img src="avant-apres-remplacement-tableau-porte-fusibles-porcelaine.webp" data-avant-apres alt="Avant/après : remplacement d'un ancien tableau à porte-fusibles en porcelaine par un tableau électrique neuf" data-legende="Avant / après : anciens porte-fusibles en porcelaine remplacés par un tableau neuf aux normes NF C 15-100" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Tableau électrique</span>
+                </div>
                 <!-- ▲▲▲ COLLEZ VOTRE NOUVELLE PHOTO DE CHANTIER JUSTE AU-DESSUS DE CETTE LIGNE ▲▲▲ -->
 
-                <div class="showcase-tile" role="listitem"><img src="motorisation-portail-fer-forge.webp" alt="Motorisation d'un portail en fer forgé avec bras Nice et feu clignotant" data-legende="Motorisation de portail en fer forgé — automatisation et confort au quotidien" loading="lazy" decoding="async" width="280" height="160"></div>
-                <div class="showcase-tile" role="listitem"><img src="installation-electrique-sauna-tonneau.webp" alt="Alimentation électrique d'un sauna tonneau extérieur" data-legende="Alimentation électrique d'un sauna tonneau extérieur, dans les règles de l'art" loading="lazy" decoding="async" width="280" height="160"></div>
-
+                <div class="showcase-tile" role="listitem">
+                    <img src="suspension-verre-laiton-salle-a-manger.webp" alt="Suspension à trois globes en verre et barre en laiton posée au plafond d'une salle à manger" data-legende="Suspension en verre et laiton posée et raccordée dans une salle à manger" style="object-position: 50% 45%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Luminaire</span>
+                </div>
                 <div class="showcase-tile text tile-red" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">🚨</span>
+                    <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
                     <span class="tile-label">Dépannage urgent 7j/7</span>
                 </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="installationpro.webp" alt="Installation électrique pro" data-legende="Installation électrique réalisée avec soin et finitions propres" loading="lazy" decoding="async" width="280" height="160">
-                </div>
-                <div class="showcase-tile text tile-light" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">💰</span>
-                    <span class="tile-label">Devis gratuit sous 24 h</span>
+                    <img src="panneaux-photovoltaiques-coucher-de-soleil.webp" alt="Panneaux photovoltaïques installés sur une toiture en bac acier, au coucher du soleil" data-legende="Panneaux photovoltaïques posés sur une toiture en bac acier, pour consommer sa propre électricité" style="object-position: 60% 100%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Photovoltaïque</span>
                 </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="tableauhallescoutras.webp" alt="Tableau électrique installé à Coutras" data-legende="Tableau électrique neuf installé à Coutras" loading="lazy" decoding="async" width="280" height="160">
+                    <img src="cablage-tableau-electrique-renovation.webp" alt="Électricien Red Den Connexion câblant un tableau électrique en rénovation" data-legende="Câblage d'un tableau électrique en rénovation, aux normes NF C 15-100" style="object-position: 50% 33%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Rénovation</span>
                 </div>
                 <div class="showcase-tile text tile-dark" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">⭐</span>
-                    <span class="tile-label">25 ans d'expérience à votre service</span>
+                    <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></span>
+                    <span class="tile-label">Devis gratuit sous 24 h</span>
+                </div>
+                <div class="showcase-tile avant-apres" role="listitem">
+                    <img src="avant-apres-installation-visiophone-portail-saint-seurin.webp" data-avant-apres alt="Avant/après : pose d'un visiophone au-dessus du clavier à code, sur un pilier de portail" data-legende="Avant / après à Saint-Seurin-sur-l'Isle : visiophone ajouté au-dessus du clavier à code, pour voir qui sonne au portail" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Visiophone</span>
                 </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="panneauxphotovoltaiques.webp" alt="Panneaux photovoltaïques" data-legende="Installation de panneaux photovoltaïques pour produire votre électricité" loading="lazy" decoding="async" width="280" height="160">
+                    <img src="ventilateur-plafond-bois-laiton.webp" alt="Ventilateur de plafond en bois et laiton avec éclairage, dans un salon" data-legende="Ventilateur de plafond avec éclairage, posé et raccordé dans un salon" style="object-position: 50% 30%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Ventilateur de plafond</span>
                 </div>
             </div>
 
             <!-- Rangée 2 : droite (sens inversé) -->
             <div class="showcase-row reverse" role="list">
-                <div class="showcase-tile" role="listitem"><img src="installation-visiophone-interphone-video.webp" alt="Installation d'un visiophone (interphone vidéo) Hikvision à l'entrée" data-legende="Visiophone (interphone vidéo) posé et configuré — voir qui sonne à votre porte" loading="lazy" decoding="async" width="280" height="160"></div>
-                <div class="showcase-tile" role="listitem"><img src="cablage-tableau-electrique-renovation.webp" alt="Électricien Red Den Connexion câblant un tableau électrique en rénovation" data-legende="Câblage d'un tableau électrique en rénovation, aux normes NF C 15-100" loading="lazy" decoding="async" width="280" height="160"></div>
+                <div class="showcase-tile" role="listitem">
+                    <img src="installation-borne-recharge-legrand-garage-vue-ensemble.webp" alt="Borne de recharge Legrand pour véhicule électrique installée dans un garage" data-legende="Borne de recharge Legrand installée dans un garage, par un électricien qualifié IRVE" style="object-position: 50% 30%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Borne de recharge</span>
+                </div>
+                <div class="showcase-tile avant-apres" role="listitem">
+                    <img src="avant-apres-remplacement-tableau-fusibles-montguyon.webp" data-avant-apres alt="Avant/après : remplacement d'un ancien tableau à fusibles par un tableau neuf à Montguyon" data-legende="Avant / après à Montguyon : ancien tableau à fusibles remplacé par un coffret neuf, protégé par différentiels 30 mA" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Tableau électrique</span>
+                </div>
                 <div class="showcase-tile text tile-dark" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">🔧</span>
-                    <span class="tile-label">Rénovation électrique complète</span>
+                    <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></span>
+                    <span class="tile-label">25 ans d'expérience à votre service</span>
                 </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="comparatif-chantier-remplacement-tableau-elec.webp" data-avant-apres alt="Avant/après remplacement de tableau électrique" data-legende="Avant / après : remplacement d'un tableau électrique vétuste" loading="lazy" decoding="async" width="280" height="160">
+                    <img src="raccordement-poele-sauna-tonneau.webp" alt="Intérieur d'un sauna tonneau en bois avec son poêle électrique raccordé" data-legende="Poêle électrique d'un sauna tonneau raccordé sur sa propre ligne depuis le tableau" style="object-position: 50% 78%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Sauna</span>
+                </div>
+                <div class="showcase-tile" role="listitem">
+                    <img src="motorisation-portail-fer-forge.webp" alt="Motorisation d'un portail en fer forgé avec bras Nice et feu clignotant" data-legende="Motorisation de portail en fer forgé, pour ouvrir sans descendre de voiture" style="object-position: 36% 50%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Portail motorisé</span>
                 </div>
                 <div class="showcase-tile text tile-red" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">🔌</span>
+                    <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6"/><path d="M15 2v6"/><path d="M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v4"/></svg></span>
                     <span class="tile-label">Borne de recharge véhicule électrique</span>
                 </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="comparatif-chantier-installation-borne-recharge.webp" data-avant-apres alt="Avant/après installation d'une borne de recharge (wallbox) pour véhicule électrique" data-legende="Avant / après : pose d'une borne de recharge (wallbox) pour véhicule électrique" loading="lazy" decoding="async" width="280" height="160">
+                    <img src="lustre-pampilles-remis-en-etat-fronsac.webp" alt="Lustre ancien à pampilles allumé sous une rosace en plâtre, à Fronsac" data-legende="Lustre ancien à pampilles réparé à Fronsac : connexions et douilles remises en état, puis repose" style="object-position: 50% 26%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Lustre rénové</span>
                 </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="remplacement-portes-fusibles.webp" data-avant-apres alt="Remplacement de portes-fusibles" data-legende="Remplacement des anciennes portes-fusibles pour plus de sécurité" loading="lazy" decoding="async" width="280" height="160">
-                </div>
-                <div class="showcase-tile text tile-light" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">✅</span>
-                    <span class="tile-label">Normes NF C 15-100 respectées</span>
-                </div>
-                <div class="showcase-tile" role="listitem">
-                    <img src="deniselec.webp" alt="Denis Mériot électricien" data-legende="Denis, votre électricien Red Den Connexion, à votre service" loading="lazy" decoding="async" width="280" height="160">
+                    <img src="cablage-tableau-electrique-differentiels.webp" alt="Câblage d'un tableau électrique ouvert : disjoncteurs, peignes et prises modulaires" data-legende="Intérieur d'un tableau électrique : disjoncteurs repérés et câblage rangé" style="object-position: 50% 45%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Câblage soigné</span>
                 </div>
             </div>
 
             <!-- Rangée 3 : gauche (plus lent) -->
             <div class="showcase-row slow" role="list">
-                <div class="showcase-tile" role="listitem"><img src="avant-apres-installation-camera-surveillance-solaire.webp" data-avant-apres alt="Avant/après : installation d'une caméra de surveillance solaire sur une maison" data-legende="Avant / après : caméra de surveillance solaire installée, sans travaux de câblage" loading="lazy" decoding="async" width="280" height="160"></div>
-                <div class="showcase-tile" role="listitem"><img src="avant-apres-remplacement-lustre-ventilateur-plafond.webp" data-avant-apres alt="Avant/après : remplacement d'un ancien lustre par un ventilateur de plafond" data-legende="Avant / après : ancien lustre remplacé par un ventilateur de plafond" loading="lazy" decoding="async" width="280" height="160"></div>
-                <div class="showcase-tile" role="listitem"><img src="installation-interrupteur-double-design.webp" alt="Installation d'un interrupteur double design en finition aluminium" data-legende="Interrupteur double design, finition aluminium soignée" loading="lazy" decoding="async" width="280" height="160"></div>
+                <div class="showcase-tile avant-apres" role="listitem">
+                    <img src="avant-apres-installation-camera-surveillance-solaire.webp" data-avant-apres alt="Avant/après : installation d'une caméra de surveillance solaire sur une maison" data-legende="Avant / après : caméra de surveillance solaire installée, sans travaux de câblage" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Caméra solaire</span>
+                </div>
                 <div class="showcase-tile" role="listitem">
-                    <img src="moietmonfrerepanneauxphotov.webp" alt="Denis et son frère installant des panneaux photovoltaïques" data-legende="Installation de panneaux photovoltaïques en équipe" loading="lazy" decoding="async" width="280" height="160">
+                    <img src="ventilateur-plafond-led-bois-montguyon.webp" alt="Ventilateur de plafond à pales en bois avec éclairage LED dans une chambre" data-legende="Ventilateur de plafond à pales en bois avec éclairage LED, posé dans une chambre" style="object-position: 50% 27%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Ventilateur LED</span>
                 </div>
                 <div class="showcase-tile text tile-red" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">⚡</span>
+                    <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
                     <span class="tile-label">Intervention rapide en Gironde</span>
                 </div>
-                <div class="showcase-tile text tile-white" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">📋</span>
-                    <span class="tile-label">Tarifs clairs, pas de surprise</span>
+                <div class="showcase-tile" role="listitem">
+                    <img src="tableau-electrique-etiquete-parafoudre-abzac.webp" alt="Tableau électrique neuf à trois rangées, circuits étiquetés et parafoudre, à Abzac" data-legende="Tableau neuf à Abzac : chaque circuit est étiqueté, avec différentiels et parafoudre" style="object-position: 50% 22%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Mise en sécurité</span>
+                </div>
+                <div class="showcase-tile avant-apres" role="listitem">
+                    <img src="comparatif-chantier-installation-borne-recharge.webp" data-avant-apres alt="Avant/après installation d'une borne de recharge (wallbox) pour véhicule électrique" data-legende="Avant / après : pose d'une borne de recharge (wallbox) pour véhicule électrique" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Borne de recharge</span>
                 </div>
                 <div class="showcase-tile text tile-dark" role="listitem">
-                    <span class="tile-icon" aria-hidden="true">🛡️</span>
-                    <span class="tile-label">Mise aux normes & sécurité</span>
+                    <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                    <span class="tile-label">Normes NF C 15-100 respectées</span>
+                </div>
+                <div class="showcase-tile" role="listitem">
+                    <img src="moietmonfrerepanneauxphotov.webp" alt="Denis, électricien Red Den Connexion, devant une toiture équipée de panneaux photovoltaïques" data-legende="Denis, votre électricien, sur un chantier photovoltaïque" style="object-position: 50% 38%" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Votre électricien</span>
+                </div>
+                <div class="showcase-tile avant-apres" role="listitem">
+                    <img src="avant-apres-remplacement-tableau-electrique-carsac-de-gurson.webp" data-avant-apres alt="Avant/après : remplacement d'un ancien tableau électrique Hager par un tableau neuf à Carsac-de-Gurson" data-legende="Avant / après à Carsac-de-Gurson : ancien tableau remplacé par un tableau électrique neuf, câblage remis en ordre dans un coffret fermé" loading="lazy" decoding="async" width="280" height="210">
+                    <span class="tile-tag" aria-hidden="true">Tableau électrique</span>
                 </div>
             </div>
 
