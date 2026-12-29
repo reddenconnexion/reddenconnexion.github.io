@@ -33,6 +33,7 @@ export default {
         '!js/fil-progression.js', // Exclure le fil de progression (manipulation du DOM, testé via E2E)
         '!js/theme-switch.js', // Exclure l'interrupteur de design (manipulation du DOM, testé via E2E)
         '!js/reveal.js', // Exclure la révélation au défilement (manipulation du DOM, testé via E2E)
+        '!js/pictos.js', // Exclure l'animation des pictogrammes (manipulation du DOM, testée via E2E)
         '!**/node_modules/**'
     ],
 
