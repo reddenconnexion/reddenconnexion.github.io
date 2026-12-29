@@ -56,6 +56,12 @@
 .pointer-down .trait,
 .experience .trait { color: #ffc81a; }
 
+/* Bloc d'illustration en tête de carte ou de page (suit l'alignement du texte) */
+.picto-bloc { line-height: 0; }
+.picto-bloc .picto3d { display: inline-block; width: 88px; height: 88px; }
+.picto-titre { margin-bottom: 1rem; }
+.picto-titre .picto3d { width: 104px; height: 104px; }
+
 @media (max-width: 768px) {
     .hero-service-pill .pill-icon { width: 32px; height: 32px; margin-left: -8px; }
     .service-card .service-icon { width: 60px; height: 60px; }

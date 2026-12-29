@@ -471,10 +471,13 @@
     <link rel="stylesheet" href="/css/logo-home.css">
     <link rel="stylesheet" href="/css/reveal.css">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=2">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil ») -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-danger" viewBox="8 5 32 32"><path d="M24 10 36.5 32h-25z"/><path d="M24 17.5v6M24 27.6v.1"/></symbol><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol></svg>
     <header>
         <nav>
             <div class="logo-section">
@@ -484,17 +487,17 @@
                 </a>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center;">
-                <a href="conseils/">📖 Conseils</a>
+                <a href="conseils/"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Conseils</a>
                 <a href="/">← Retour</a>
             </div>
         </nav>
     </header>
 
     <section class="hero-service">
-        <div class="urgence-badge">🚨 URGENCE 24h/24 - 7j/7</div>
+        <div class="urgence-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-danger"/></svg> URGENCE 24h/24 - 7j/7</div>
         <h1>Dépannage Électrique Urgent</h1>
         <p class="subtitle">Intervention Rapide à St Médard de Guizières et dans un rayon de 50 km</p>
-        <a href="tel:0695100823" class="cta-urgent">📞 06 95 10 08 23 - Appelez Maintenant</a>
+        <a href="tel:0695100823" class="cta-urgent"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> 06 95 10 08 23 - Appelez Maintenant</a>
         <p style="margin-top: 1.2rem; font-size: 1.1rem;">À partir de 90 € pour une intervention simple en journée. Prix annoncé au téléphone, avant de prendre la route. <a href="tarifs-devis.html" style="color: white; text-decoration: underline; font-weight: bold;">Voir les tarifs</a></p>
     </section>
 
@@ -506,32 +509,32 @@
         </p>
         <div class="problems-grid">
             <div class="problem-card">
-                <div class="problem-icon">⚠️</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="danger" src="/pictos/danger.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Panne de Courant Totale</h3>
                 <p>Plus d'électricité dans toute la maison ou une partie ? Je diagnostique et répare rapidement la source du problème.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">🔌</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Disjoncteur qui Saute</h3>
                 <p>Votre disjoncteur saute en permanence ? C'est un signe de surcharge ou de court-circuit. Intervention immédiate nécessaire.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">⚡</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Court-Circuit</h3>
                 <p>Odeur de brûlé, étincelles ou fumée ? Danger imminent ! Coupez le courant et appelez-moi en urgence.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">🔥</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="flamme" src="/pictos/flamme.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Prise ou Interrupteur Chaud</h3>
                 <p>Une prise ou un interrupteur anormalement chaud indique un problème grave. Ne touchez pas et contactez-moi immédiatement.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">💡</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="ampoule" src="/pictos/ampoule.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Lumières qui Clignotent</h3>
                 <p>Des variations de tension peuvent endommager vos appareils. J'identifie et corrige le problème rapidement.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">🛡️</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="cle" src="/pictos/cle.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Tableau Électrique Défaillant</h3>
                 <p>Tableau qui fait du bruit, qui chauffe ou qui sent le brûlé ? Risque d'incendie élevé. Intervention urgente requise.</p>
             </div>
@@ -543,22 +546,22 @@
         <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem; font-size: 1.1rem;">Quatre pannes réelles sur lesquelles je suis intervenu en 2026.</p>
         <div class="problems-grid">
             <div class="problem-card">
-                <div class="problem-icon">🔌</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Différentiel hors service à Arveyres</h3>
                 <p>L'interrupteur différentiel du tableau était hors service. Je l'ai remplacé par un modèle plus robuste, de la même marque que les disjoncteurs en place.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">⚡</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="prise" src="/pictos/prise.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Circuits sans courant à Saint-Médard-de-Guizières</h3>
                 <p>Plusieurs circuits n'étaient plus alimentés. J'ai resserré les bornes des disjoncteurs au tableau et refixé une prise dans la véranda. Réglé dans la première heure.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">🍞</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Une partie du logement coupée à Libourne</h3>
                 <p>L'usage du grille-pain avait fait déclencher un différentiel, dans un logement équipé de trois tableaux. Contrôle des tableaux, réenclenchement et vérification des circuits.</p>
             </div>
             <div class="problem-card">
-                <div class="problem-icon">🏚️</div>
+                <div class="problem-icon picto-bloc"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Coupure générale au Pizou</h3>
                 <p>Le disjoncteur général se déclenchait. J'ai repris le câblage de deux boîtes de raccordement, dont une dans l'étable, et déposé plusieurs circuits inutilisés.</p>
             </div>
@@ -723,7 +726,7 @@
     <section class="contact-cta">
         <h2>Une Urgence Électrique ?</h2>
         <p style="font-size: 1.3rem; margin: 2rem 0;">Ne prenez aucun risque avec l'électricité</p>
-        <a href="tel:0695100823" class="cta-urgent">📞 Appelez-moi Maintenant : 06 95 10 08 23</a>
+        <a href="tel:0695100823" class="cta-urgent"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Appelez-moi Maintenant : 06 95 10 08 23</a>
         <p style="margin-top: 2rem; opacity: 0.9;">Disponible 24h/24 - 7j/7 pour votre sécurité</p>
     </section>
 
@@ -737,5 +740,6 @@
     <script src="/js/faq.js" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
     <script src="/js/reveal.js" defer></script>
+    <script src="/js/pictos.js?v=2" defer></script>
 </body>
 </html>

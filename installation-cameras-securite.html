@@ -425,10 +425,13 @@
     <link rel="stylesheet" href="/css/logo-home.css">
     <link rel="stylesheet" href="/css/reveal.css">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=2">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil ») -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol></svg>
     <header>
         <nav>
             <div class="logo-section">
@@ -438,16 +441,17 @@
                 </a>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center;">
-                <a href="conseils/">📖 Conseils</a>
+                <a href="conseils/"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Conseils</a>
                 <a href="/">← Retour</a>
             </div>
         </nav>
     </header>
 
     <section class="hero-service">
-        <h1>📷 Installation Caméras de Sécurité</h1>
+        <div class="picto-bloc picto-titre"><img class="picto3d" data-picto="camera" src="/pictos/camera.webp" alt="" width="88" height="88"></div>
+        <h1>Installation Caméras de Sécurité</h1>
         <p>Câblage et installation électrique de votre système de vidéosurveillance</p>
-        <a href="tel:0695100823" class="cta-button">📞 Demander un Devis Gratuit</a>
+        <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Demander un Devis Gratuit</a>
     </section>
 
     <section>
@@ -464,22 +468,22 @@
         <h2>Domaines d'Application</h2>
         <div class="use-case-grid">
             <div class="use-case-card">
-                <div class="icon">🏠</div>
+                <div class="icon picto-bloc"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Maisons & Pavillons</h3>
                 <p>Surveillance de l'entrée, du garage, du jardin et des accès. Caméras extérieures et intérieures avec vision nocturne.</p>
             </div>
             <div class="use-case-card">
-                <div class="icon">🏢</div>
+                <div class="icon picto-bloc"><img class="picto3d" data-picto="batiment" src="/pictos/batiment.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Commerces & Bureaux</h3>
                 <p>Protection contre le vol, surveillance des caisses et des stocks. Enregistrement continu ou sur détection de mouvement.</p>
             </div>
             <div class="use-case-card">
-                <div class="icon">🏭</div>
+                <div class="icon picto-bloc"><img class="picto3d" data-picto="hangar" src="/pictos/hangar.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Entrepôts & Industries</h3>
                 <p>Couverture de grands espaces, périmètres étendus, zones de chargement et d'accès avec câblage longue distance.</p>
             </div>
             <div class="use-case-card">
-                <div class="icon">🌿</div>
+                <div class="icon picto-bloc"><img class="picto3d" data-picto="hangar" src="/pictos/hangar.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Propriétés Agricoles</h3>
                 <p>Surveillance des bâtiments agricoles, hangars, vergers et entrées de propriété dans les zones rurales de Gironde.</p>
             </div>
@@ -490,32 +494,32 @@
         <h2>Ma Prestation Électrique Complète</h2>
         <div class="components-grid">
             <div class="component-card">
-                <div class="component-icon">📋</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="devis" src="/pictos/devis.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Étude & Planification</h3>
                 <p>Visite de votre site, analyse des angles de couverture souhaités et planification du parcours de câbles optimal pour minimiser l'impact visuel.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🔌</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Alimentation Électrique</h3>
                 <p>Création de circuits dédiés depuis le tableau, pose de prises pour enregistreur (NVR/DVR) et alimentation des caméras (PoE ou 12V).</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">📡</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="prise" src="/pictos/prise.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Passage de Câbles</h3>
                 <p>Tirage de câbles RJ45 (réseau), coaxiaux ou d'alimentation dans des chemins de câbles discrets, moulures ou sous-plâtre selon la configuration.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">📷</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="camera" src="/pictos/camera.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Fixation des Caméras</h3>
                 <p>Pose en hauteur aux emplacements stratégiques définis (angles d'entrée, zones sensibles), fixations solides adaptées au support (béton, bois, métal).</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🖥️</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="ecran" src="/pictos/ecran.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Installation Enregistreur</h3>
                 <p>Raccordement et installation de l'enregistreur (NVR/DVR) dans un local sécurisé, avec alimentation ondulée pour continuité en cas de coupure.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">✅</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="bouclier" src="/pictos/bouclier.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Mise en Service</h3>
                 <p>Configuration de base des caméras, vérification des images, test de la détection de mouvement et explication du fonctionnement.</p>
             </div>
@@ -526,22 +530,22 @@
         <h2>Types de Caméras Compatibles</h2>
         <div class="steps-grid">
             <div class="step-card">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🌐</div>
+                <div class="picto-bloc" style="margin-bottom: 1rem;"><img class="picto3d" data-picto="camera" src="/pictos/camera.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Caméras IP / PoE</h3>
                 <p>Alimentées et connectées via un seul câble réseau RJ45. Qualité HD, accès à distance via smartphone.</p>
             </div>
             <div class="step-card">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">📺</div>
+                <div class="picto-bloc" style="margin-bottom: 1rem;"><img class="picto3d" data-picto="ecran" src="/pictos/ecran.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Caméras Analogiques HD</h3>
                 <p>Câble coaxial + alimentation séparée. Fiables et économiques, idéales pour les grandes distances.</p>
             </div>
             <div class="step-card">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">📶</div>
+                <div class="picto-bloc" style="margin-bottom: 1rem;"><img class="picto3d" data-picto="wifi" src="/pictos/wifi.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Caméras WiFi</h3>
                 <p>Nécessitent uniquement une alimentation électrique. Flexibles, idéales dans les zones difficiles à câbler.</p>
             </div>
             <div class="step-card">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🌙</div>
+                <div class="picto-bloc" style="margin-bottom: 1rem;"><img class="picto3d" data-picto="lune" src="/pictos/lune.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Vision Nocturne</h3>
                 <p>Infrarouge ou couleur en basse lumière. J'assure le positionnement optimal pour une couverture nocturne efficace.</p>
             </div>
@@ -575,7 +579,7 @@
             et toute la Gironde nord.
         </p>
         <div style="text-align: center; margin-top: 3rem;">
-            <a href="tel:0695100823" class="cta-button">📞 06 95 10 08 23 — Appelez-moi</a>
+            <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> 06 95 10 08 23 — Appelez-moi</a>
         </div>
     </section>
 
@@ -670,5 +674,6 @@
     <script src="/js/faq.js" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
     <script src="/js/reveal.js" defer></script>
+    <script src="/js/pictos.js?v=2" defer></script>
 </body>
 </html>

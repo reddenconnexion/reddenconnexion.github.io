@@ -42,4 +42,26 @@ test.describe('Pictogrammes', () => {
         await page.waitForTimeout(800);
         expect(planches).toEqual([]);
     });
+
+    for (const chemin of [
+        'tarifs-devis', 'renovation-electrique', 'installation-cameras-securite',
+        'installation-climatisation', 'installation-panneaux-photovoltaiques',
+        'installation-prise-vehicule-electrique', 'installation-tableau',
+        'depannage-urgent', 'depannage-interrupteur-differentiel',
+    ]) {
+        test(`${chemin} : images présentes, symboles définis, plus d'émoticône`, async ({ page, request }) => {
+            await page.goto(`/${chemin}.html`);
+            const noms = await page.locator('.picto3d').evaluateAll(els => [...new Set(els.map(e => e.dataset.picto))]);
+            expect(noms.length).toBeGreaterThan(3);
+            for (const nom of noms) {
+                expect((await request.get(`/pictos/${nom}.webp`)).ok()).toBe(true);
+                expect((await request.get(`/pictos/anim/${nom}.webp`)).ok()).toBe(true);
+            }
+            const manquants = await page.locator('.trait use').evaluateAll(els =>
+                els.map(e => e.getAttribute('href')).filter(h => !document.querySelector(h)));
+            expect(manquants).toEqual([]);
+            const texte = await page.locator('main, section, header').allTextContents();
+            expect(texte.join(' ')).not.toMatch(/[\u{1F300}-\u{1FAFF}\u26A1\u2744\u2600]/u);
+        });
+    }
 });
