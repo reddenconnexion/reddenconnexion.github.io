@@ -439,10 +439,13 @@
     <link rel="stylesheet" href="/css/logo-home.css">
     <link rel="stylesheet" href="/css/reveal.css">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=2">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil ») -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-clim" viewBox="8 5 32 32"><rect x="11.5" y="11" width="25" height="10.5" rx="2.5"/><path d="M16 17h11"/><path d="M17 25.5c0 3-2.5 3-2.5 6M31 25.5c0 3 2.5 3 2.5 6"/></symbol><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol></svg>
     <header>
         <nav>
             <div class="logo-section">
@@ -452,16 +455,17 @@
                 </a>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center;">
-                <a href="conseils/">📖 Conseils</a>
+                <a href="conseils/"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Conseils</a>
                 <a href="/">← Retour</a>
             </div>
         </nav>
     </header>
 
     <section class="hero-service">
-        <h1>❄️ Installation de Climatisation</h1>
+        <div class="picto-bloc picto-titre"><img class="picto3d" data-picto="clim" src="/pictos/clim.webp" alt="" width="88" height="88"></div>
+        <h1>Installation de Climatisation</h1>
         <p class="subtitle">Ligne dédiée, protection au tableau et raccordement de votre clim monosplit ou multisplit</p>
-        <a href="tel:0695100823" class="cta-button">📞 Demander un Devis Gratuit</a>
+        <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Demander un Devis Gratuit</a>
     </section>
 
     <section>
@@ -478,12 +482,12 @@
         <h2>Monosplit ou Multisplit</h2>
         <div class="use-case-grid">
             <div class="use-case-card">
-                <div class="icon">🛏️</div>
+                <div class="icon picto-bloc"><img class="picto3d" data-picto="clim" src="/pictos/clim.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Monosplit mural</h3>
                 <p>Une unité extérieure, une unité intérieure : la solution la plus courante pour une chambre, un séjour ou un bureau. Un circuit dédié et une liaison électrique entre les deux unités.</p>
             </div>
             <div class="use-case-card">
-                <div class="icon">🏠</div>
+                <div class="icon picto-bloc"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Multisplit</h3>
                 <p>Une seule unité extérieure pour climatiser deux à cinq pièces. L'alimentation se fait sur l'unité extérieure, avec une liaison électrique vers chaque unité intérieure. Puissance et protection à dimensionner avec soin.</p>
             </div>
@@ -494,39 +498,39 @@
         <h2>Ma Prestation Électrique</h2>
         <div class="components-grid">
             <div class="component-card">
-                <div class="component-icon">📋</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="devis" src="/pictos/devis.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Visite & Vérification</h3>
                 <p>Contrôle du tableau (place disponible, état), de la puissance souscrite et du disjoncteur de branchement. Repérage des emplacements des unités et du meilleur parcours de câble.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">⚡</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Circuit Dédié</h3>
                 <p>Création d'une ligne spécialisée depuis le tableau, avec une section de câble adaptée à la puissance de l'appareil et à la longueur du parcours.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🛡️</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Protection au Tableau</h3>
                 <p>Disjoncteur au calibre préconisé par le fabricant et protection différentielle 30 mA du type adapté aux appareils à variation de vitesse (Inverter).</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🔌</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="cle" src="/pictos/cle.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Coupure de Proximité</h3>
                 <p>Interrupteur étanche posé près de l'unité extérieure, pour couper l'appareil en toute sécurité lors de l'entretien ou d'une intervention.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🔗</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="clim" src="/pictos/clim.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Raccordement des Unités</h3>
                 <p>Raccordement de l'alimentation et de la liaison entre unité extérieure et unité(s) intérieure(s), câbles extérieurs protégés des UV et des chocs. Alimentation de la pompe de relevage si besoin.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">✅</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="bouclier" src="/pictos/bouclier.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Contrôles & Essais</h3>
                 <p>Vérification de la continuité de terre, de l'isolement et du déclenchement du différentiel. Tout est prêt et contrôlé pour la mise en service.</p>
             </div>
         </div>
 
         <div class="note-box">
-            <strong>❄️ Et la partie frigorifique ?</strong><br>
+            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-clim"/></svg> Et la partie frigorifique ?</strong><br>
             La pose des liaisons frigorifiques, le tirage au vide et la mise en service d'une climatisation doivent être réalisés par une entreprise titulaire de l'<strong>attestation de capacité</strong> pour la manipulation des fluides frigorigènes. C'est la loi, et c'est aussi une garantie pour vous : sans cette attestation, la garantie constructeur peut sauter. Je travaille en coordination avec un frigoriste certifié : les emplacements sont validés ensemble et la partie électrique est prête et contrôlée le jour de sa venue.
         </div>
     </section>
@@ -586,7 +590,7 @@
             et toute la Gironde nord.
         </p>
         <div style="text-align: center; margin-top: 3rem;">
-            <a href="tel:0695100823" class="cta-button">📞 06 95 10 08 23 — Appelez-moi</a>
+            <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> 06 95 10 08 23 — Appelez-moi</a>
         </div>
     </section>
 
@@ -681,5 +685,6 @@
     <script src="/js/faq.js" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
     <script src="/js/reveal.js" defer></script>
+    <script src="/js/pictos.js?v=2" defer></script>
 </body>
 </html>

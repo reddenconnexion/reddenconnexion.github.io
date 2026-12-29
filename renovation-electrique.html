@@ -491,10 +491,13 @@
     <link rel="stylesheet" href="/css/logo-home.css">
     <link rel="stylesheet" href="/css/reveal.css">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=2">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil ») -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-etoile" viewBox="8 5 32 32"><path d="m24 9.5 4 8.3 9 1.2-6.6 6.3 1.6 9-8-4.4-8 4.4 1.6-9L11 19l9-1.2z" fill="currentColor"/></symbol><symbol id="t-euro" viewBox="8 5 32 32"><path d="M32 13.5A10.5 10.5 0 1 0 32 29.5M12 19.3h14M12 23.7h12.5"/></symbol><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol></svg>
     <header>
         <nav>
             <div class="logo-section">
@@ -504,7 +507,7 @@
                 </a>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center;">
-                <a href="conseils/">📖 Conseils</a>
+                <a href="conseils/"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Conseils</a>
                 <a href="/">← Retour</a>
             </div>
         </nav>
@@ -515,10 +518,10 @@
         <p class="subtitle">Mise en conformité NF C 15-100 des installations électriques vétustes à Libourne, Coutras et en Gironde — devis gratuit</p>
         <div style="margin: 2rem 0;">
             <span class="badge">✓ NF C 15-100</span>
-            <span class="badge">🏆 25 ans d'expérience</span>
-            <span class="badge">💰 Devis gratuit</span>
+            <span class="badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-etoile"/></svg> 25 ans d'expérience</span>
+            <span class="badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-euro"/></svg> Devis gratuit</span>
         </div>
-        <a href="tel:0695100823" class="cta-button">📞 Demander un Devis Gratuit</a>
+        <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Demander un Devis Gratuit</a>
     </section>
 
     <section>
@@ -538,32 +541,32 @@
         <h2>Signes qu'une Rénovation Électrique est Nécessaire</h2>
         <div class="signs-grid">
             <div class="sign-card">
-                <div class="sign-icon">⚠️</div>
+                <div class="sign-icon picto-bloc"><img class="picto3d" data-picto="danger" src="/pictos/danger.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Installation Ancienne</h3>
                 <p>Votre installation a plus de 15 ans ? Les normes ont évolué et votre sécurité n'est plus assurée. Fils sans gaine, prises sans terre, tableau obsolète...</p>
             </div>
             <div class="sign-card">
-                <div class="sign-icon">🔌</div>
+                <div class="sign-icon picto-bloc"><img class="picto3d" data-picto="prise" src="/pictos/prise.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Prises Insuffisantes</h3>
                 <p>Vous utilisez des multiprises en cascade ? C'est dangereux ! Une installation moderne doit prévoir suffisamment de prises dans chaque pièce selon la norme.</p>
             </div>
             <div class="sign-card">
-                <div class="sign-icon">⚡</div>
+                <div class="sign-icon picto-bloc"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Disjoncteur Qui Saute</h3>
                 <p>Des coupures fréquentes indiquent une surcharge ou un défaut d'installation. Votre tableau n'est plus adapté à vos besoins actuels en électricité.</p>
             </div>
             <div class="sign-card">
-                <div class="sign-icon">🏚️</div>
+                <div class="sign-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Absence de Terre</h3>
                 <p>Les prises sans prise de terre sont interdites par la norme NF C 15-100. C'est un risque majeur d'électrocution en cas de défaut d'isolement.</p>
             </div>
             <div class="sign-card">
-                <div class="sign-icon">📋</div>
+                <div class="sign-icon picto-bloc"><img class="picto3d" data-picto="devis" src="/pictos/devis.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Vente ou Location</h3>
                 <p>Le diagnostic électrique obligatoire révèle des anomalies ? Une mise aux normes s'impose avant de vendre ou louer votre bien.</p>
             </div>
             <div class="sign-card">
-                <div class="sign-icon">🏗️</div>
+                <div class="sign-icon picto-bloc"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Travaux de Rénovation</h3>
                 <p>Vous rénovez votre logement ? C'est le moment idéal pour moderniser entièrement votre installation électrique et la mettre aux normes.</p>
             </div>
@@ -690,32 +693,32 @@
         <h2>Les Bénéfices d'une Rénovation Électrique</h2>
         <div class="benefits-grid">
             <div class="benefit-card">
-                <div class="benefit-icon">🛡️</div>
+                <div class="benefit-icon picto-bloc"><img class="picto3d" data-picto="bouclier" src="/pictos/bouclier.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Sécurité Maximale</h3>
                 <p>Protection contre les risques d'électrocution et d'incendie pour toute votre famille.</p>
             </div>
             <div class="benefit-card">
-                <div class="benefit-icon">📈</div>
+                <div class="benefit-icon picto-bloc"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Valorisation du Bien</h3>
                 <p>Une installation aux normes augmente la valeur de votre logement de 5 à 10%.</p>
             </div>
             <div class="benefit-card">
-                <div class="benefit-icon">⚡</div>
+                <div class="benefit-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Performance</h3>
                 <p>Plus de coupures intempestives. Installation adaptée à vos besoins en puissance.</p>
             </div>
             <div class="benefit-card">
-                <div class="benefit-icon">💰</div>
+                <div class="benefit-icon picto-bloc"><img class="picto3d" data-picto="euro" src="/pictos/euro.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Économies d'Énergie</h3>
                 <p>Une installation moderne et optimisée consomme moins d'électricité.</p>
             </div>
             <div class="benefit-card">
-                <div class="benefit-icon">🏠</div>
+                <div class="benefit-icon picto-bloc"><img class="picto3d" data-picto="ampoule" src="/pictos/ampoule.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Confort Quotidien</h3>
                 <p>Assez de prises partout, plus besoin de multiprises dangereuses.</p>
             </div>
             <div class="benefit-card">
-                <div class="benefit-icon">📋</div>
+                <div class="benefit-icon picto-bloc"><img class="picto3d" data-picto="devis" src="/pictos/devis.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Conformité Légale</h3>
                 <p>Respecte les obligations en cas de vente, location ou construction.</p>
             </div>
@@ -848,7 +851,7 @@
     <section class="contact-cta">
         <h2>Prêt à Rénover Votre Installation Électrique ?</h2>
         <p style="font-size: 1.2rem; margin: 2rem 0;">Obtenez un devis gratuit et personnalisé</p>
-        <a href="tel:0695100823" class="cta-button">📞 06 95 10 08 23 - Devis Gratuit</a>
+        <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> 06 95 10 08 23 - Devis Gratuit</a>
         <p style="margin-top: 2rem; opacity: 0.9;">Diagnostic complet • Travaux aux normes • Garantie décennale</p>
     </section>
 
@@ -862,5 +865,6 @@
     <script src="/js/faq.js" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
     <script src="/js/reveal.js" defer></script>
+    <script src="/js/pictos.js?v=2" defer></script>
 </body>
 </html>

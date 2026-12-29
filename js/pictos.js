@@ -43,7 +43,8 @@
     }
 
     pictos.forEach(function (img) {
-        var zone = img.closest('a, button, .service-card') || img;
+        var bloc = img.closest('.picto-bloc:not(.picto-titre)');
+        var zone = img.closest('a, button, .service-card') || (bloc && bloc.parentElement) || img;
         zone.addEventListener('pointerenter', function () { jouer(img); });
         zone.addEventListener('focusin', function () { jouer(img); });
     });

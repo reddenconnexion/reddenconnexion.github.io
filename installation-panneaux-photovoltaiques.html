@@ -420,10 +420,13 @@
     <link rel="stylesheet" href="/css/logo-home.css">
     <link rel="stylesheet" href="/css/reveal.css">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=2">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil ») -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-devis" viewBox="8 5 32 32"><path d="M15.5 9.5h11.5l5.5 5.5v18.5h-17zM20 19.5h8M20 24h8M20 28.5h4.5"/></symbol><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol></svg>
     <header>
         <nav>
             <div class="logo-section">
@@ -433,16 +436,17 @@
                 </a>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center;">
-                <a href="conseils/">📖 Conseils</a>
+                <a href="conseils/"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Conseils</a>
                 <a href="/">← Retour</a>
             </div>
         </nav>
     </header>
 
     <section class="hero-service">
-        <h1>☀️ Installation Panneaux Photovoltaïques</h1>
+        <div class="picto-bloc picto-titre"><img class="picto3d" data-picto="solaire" src="/pictos/solaire.webp" alt="" width="88" height="88"></div>
+        <h1>Installation Panneaux Photovoltaïques</h1>
         <p>Raccordement électrique professionnel pour votre installation solaire</p>
-        <a href="tel:0695100823" class="cta-button">📞 Demander un Devis Gratuit</a>
+        <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Demander un Devis Gratuit</a>
     </section>
 
     <section>
@@ -454,7 +458,7 @@
             Avec <strong>25 ans d'expérience en électricité</strong>, je garantis une installation conforme aux normes en vigueur, sûre et optimisée pour maximiser la production de votre installation photovoltaïque.
         </p>
         <p class="intro-text" style="background: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 1rem 1.2rem; border-radius: 8px; text-align: left;">
-            📋 <a href="realisations/installation-photovoltaique-laruscade.html" style="color: #0369a1; font-weight: bold; text-decoration: underline;">Étude de cas : installation 18 kWc + 50 kWh batteries à Laruscade</a> — déroulé du chantier, vidéo et fourchette de prix.
+            <svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> <a href="realisations/installation-photovoltaique-laruscade.html" style="color: #0369a1; font-weight: bold; text-decoration: underline;">Étude de cas : installation 18 kWc + 50 kWh batteries à Laruscade</a> — déroulé du chantier, vidéo et fourchette de prix.
         </p>
     </section>
 
@@ -498,32 +502,32 @@
         <h2>Composants de l'Installation Électrique Solaire</h2>
         <div class="components-grid">
             <div class="component-card">
-                <div class="component-icon">🔆</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="solaire" src="/pictos/solaire.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Câbles DC Solaires</h3>
                 <p>Câbles spéciaux résistants aux UV et aux intempéries, adaptés à la haute tension continue des panneaux photovoltaïques.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">⚡</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Onduleur</h3>
                 <p>Cœur du système : convertit le courant continu produit par les panneaux en courant alternatif 230V utilisable dans votre logement.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🛡️</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="bouclier" src="/pictos/bouclier.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Protections DC & AC</h3>
                 <p>Disjoncteurs et fusibles côté courant continu et alternatif pour protéger l'installation et les personnes.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">⛈️</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="danger" src="/pictos/danger.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Parafoudre</h3>
                 <p>Protection indispensable contre les surtensions liées à la foudre, protège l'onduleur et les équipements électroniques.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">📊</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="compteur" src="/pictos/compteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Compteur de Production</h3>
                 <p>Suivi en temps réel de votre production solaire. Obligatoire pour les contrats de revente avec Enedis.</p>
             </div>
             <div class="component-card">
-                <div class="component-icon">🔌</div>
+                <div class="component-icon picto-bloc"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Tableau Dédié</h3>
                 <p>Coffret électrique spécifique pour l'installation photovoltaïque, séparé du tableau général de votre logement.</p>
             </div>
@@ -557,7 +561,7 @@
             et toute la Gironde nord.
         </p>
         <div style="text-align: center; margin-top: 3rem;">
-            <a href="tel:0695100823" class="cta-button">📞 06 95 10 08 23 — Appelez-moi</a>
+            <a href="tel:0695100823" class="cta-button"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> 06 95 10 08 23 — Appelez-moi</a>
         </div>
     </section>
 
@@ -652,5 +656,6 @@
     <script src="/js/faq.js" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
     <script src="/js/reveal.js" defer></script>
+    <script src="/js/pictos.js?v=2" defer></script>
 </body>
 </html>

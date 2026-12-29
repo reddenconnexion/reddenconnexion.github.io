@@ -516,10 +516,13 @@
     <link rel="stylesheet" href="/css/logo-home.css">
     <link rel="stylesheet" href="/css/reveal.css">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=2">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil ») -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-ampoule" viewBox="8 5 32 32"><path d="M19.5 27.5c0-3.5-4.5-4.7-4.5-10a9 9 0 0 1 18 0c0 5.3-4.5 6.5-4.5 10z"/><path d="M20.5 32h7"/></symbol><symbol id="t-eclair" viewBox="8 5 32 32"><path d="M28 9 16.5 22.5h14L24 33"/></symbol><symbol id="t-lieu" viewBox="8 5 32 32"><path d="M24 33.5s-9.5-7.5-9.5-14.8a9.5 9.5 0 0 1 19 0c0 7.3-9.5 14.8-9.5 14.8z"/><circle cx="24" cy="18.7" r="3"/></symbol><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol></svg>
 
     <header>
         <nav>
@@ -530,7 +533,7 @@
                 </a>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center;">
-                <a href="conseils/">📖 Conseils</a>
+                <a href="conseils/"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Conseils</a>
                 <a href="/">← Retour</a>
             </div>
         </nav>
@@ -540,7 +543,7 @@
         <div class="gratuit-badge">Devis 100 % gratuit &amp; sans engagement</div>
         <h1>Tarifs Électricien &amp; Devis Gratuit</h1>
         <p>Denis MERIOT — Red Den Connexion, électricien depuis 25 ans, installé à St Médard de Guizières. Tarifs transparents, pas de surprises.</p>
-        <a href="tel:0695100823" class="cta-urgent">📞 06 95 10 08 23 — Devis Gratuit</a>
+        <a href="tel:0695100823" class="cta-urgent"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> 06 95 10 08 23 — Devis Gratuit</a>
     </section>
 
     <!-- Tarifs indicatifs -->
@@ -554,7 +557,7 @@
         <div class="tarifs-grid">
 
             <div class="tarif-card">
-                <div class="tarif-icon">🚨</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="cle" src="/pictos/cle.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Dépannage Urgent 24h/24</h3>
                 <div class="tarif-price">À partir de 90 €</div>
                 <p>Intervention sur panne de courant, disjoncteur qui saute, court-circuit ou câble endommagé. Majoration pour les interventions de nuit (22h–7h), les dimanches et jours fériés — je vous annonce le tarif au téléphone avant de prendre la route.</p>
@@ -562,7 +565,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">🔌</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Remplacement Disjoncteur Différentiel</h3>
                 <div class="tarif-price">À partir de 120 €</div>
                 <p>Remplacement d'un interrupteur différentiel ou d'un disjoncteur défaillant dans votre tableau électrique, pièce et pose comprises.</p>
@@ -570,7 +573,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">⚡</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Tableau Électrique Neuf</h3>
                 <div class="tarif-price">À partir de 800 €</div>
                 <p>Remplacement complet du tableau (coffret, disjoncteurs, différentiels) aux normes NF C 15-100. Tarif selon nombre de circuits.</p>
@@ -578,7 +581,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">🏠</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Rénovation Électrique Complète</h3>
                 <div class="tarif-price">Sur devis</div>
                 <p>Remise aux normes complète d'un logement (câblage, tableau, prises, éclairage). Comptez entre 3 000 € et 8 000 € pour 100 m² selon l'état existant.</p>
@@ -586,7 +589,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">☀️</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="solaire" src="/pictos/solaire.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Panneaux Photovoltaïques</h3>
                 <div class="tarif-price">Sur devis</div>
                 <p>Fourniture et installation de panneaux solaires (3 kWc à 18 kWc), onduleur, raccordement réseau et mise en service. Je ne suis pas certifié RGE : la prime à l'autoconsommation et le contrat de rachat du surplus exigent un installateur RGE, mes installations n'y ouvrent donc pas droit.</p>
@@ -594,7 +597,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">🚗</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="voiture" src="/pictos/voiture.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Borne de Recharge IRVE (Wallbox)</h3>
                 <div class="tarif-price">À partir de 500 €</div>
                 <p>Installation d'une prise ou borne de recharge pour véhicule électrique. Prix selon distance au tableau et équipements. Aide ADVENIR possible.</p>
@@ -602,7 +605,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">❄️</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="clim" src="/pictos/clim.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Installation de Climatisation</h3>
                 <div class="tarif-price">Sur devis</div>
                 <p>Ligne dédiée depuis le tableau, protection, coupure de proximité et raccordement d'un monosplit ou multisplit. Prix selon distance au tableau et état du tableau.</p>
@@ -610,7 +613,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">📷</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="camera" src="/pictos/camera.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Caméras de Sécurité</h3>
                 <div class="tarif-price">Sur devis</div>
                 <p>Installation d'un système de vidéosurveillance (caméras IP ou analogiques), câblage, pose et configuration. Forfait selon nombre de caméras.</p>
@@ -618,7 +621,7 @@
             </div>
 
             <div class="tarif-card">
-                <div class="tarif-icon">🔧</div>
+                <div class="tarif-icon picto-bloc"><img class="picto3d" data-picto="ampoule" src="/pictos/ampoule.webp" loading="lazy" alt="" width="88" height="88"></div>
                 <h3>Petits Travaux &amp; Dépannages</h3>
                 <div class="tarif-price">À partir de 60 €</div>
                 <p>Ajout de prise, interrupteur, luminaire, passage de câble, mise à la terre. Tarif horaire ou forfait selon nature du travail. Déplacement inclus en zone principale.</p>
@@ -628,7 +631,7 @@
         </div>
 
         <div class="info-box">
-            💡 <strong>Tous les tarifs incluent la main-d'œuvre. TVA non applicable, art. 293 B du CGI.</strong>
+            <svg class="trait" aria-hidden="true" focusable="false"><use href="#t-ampoule"/></svg> <strong>Tous les tarifs incluent la main-d'œuvre. TVA non applicable, art. 293 B du CGI.</strong>
             Le matériel est facturé au prix du marché, fourni par des distributeurs professionnels (Rexel, Sonepar).
             Denis MERIOT vous présente un devis détaillé avant chaque chantier.
         </div>
@@ -640,22 +643,22 @@
             <h2>Comment Obtenir Votre Devis Gratuit ?</h2>
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.8rem; max-width: 900px; margin: 0 auto;">
                 <div style="text-align:center; padding: 1.5rem; background: white; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.07);">
-                    <div style="font-size:2.5rem; margin-bottom:0.8rem;">📞</div>
+                    <div class="picto-bloc" style="margin-bottom:0.8rem;"><img class="picto3d" data-picto="telephone" src="/pictos/telephone.webp" loading="lazy" alt="" width="88" height="88"></div>
                     <h3 style="color:#1a1a1a; margin-bottom:0.5rem;">1. Appelez-moi</h3>
                     <p style="color:#666;">Décrivez vos besoins par téléphone au <strong><a href="tel:0695100823" style="color:#ff3333; text-decoration:none;">06 95 10 08 23</a></strong>. Disponible 24h/24 pour les urgences.</p>
                 </div>
                 <div style="text-align:center; padding: 1.5rem; background: white; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.07);">
-                    <div style="font-size:2.5rem; margin-bottom:0.8rem;">🏠</div>
+                    <div class="picto-bloc" style="margin-bottom:0.8rem;"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="88" height="88"></div>
                     <h3 style="color:#1a1a1a; margin-bottom:0.5rem;">2. Visite &amp; Diagnostic</h3>
                     <p style="color:#666;">Denis MERIOT se déplace chez vous pour évaluer l'installation et prendre les mesures nécessaires.</p>
                 </div>
                 <div style="text-align:center; padding: 1.5rem; background: white; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.07);">
-                    <div style="font-size:2.5rem; margin-bottom:0.8rem;">📋</div>
+                    <div class="picto-bloc" style="margin-bottom:0.8rem;"><img class="picto3d" data-picto="devis" src="/pictos/devis.webp" loading="lazy" alt="" width="88" height="88"></div>
                     <h3 style="color:#1a1a1a; margin-bottom:0.5rem;">3. Devis Détaillé</h3>
                     <p style="color:#666;">Vous recevez un devis écrit clair : matériel, main-d'œuvre, délai. Aucune surprise à la facturation.</p>
                 </div>
                 <div style="text-align:center; padding: 1.5rem; background: white; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.07);">
-                    <div style="font-size:2.5rem; margin-bottom:0.8rem;">✅</div>
+                    <div class="picto-bloc" style="margin-bottom:0.8rem;"><img class="picto3d" data-picto="bouclier" src="/pictos/bouclier.webp" loading="lazy" alt="" width="88" height="88"></div>
                     <h3 style="color:#1a1a1a; margin-bottom:0.5rem;">4. Travaux &amp; Garantie</h3>
                     <p style="color:#666;">Intervention soignée, aux normes NF C 15-100. Travaux garantis avec attestation de conformité si nécessaire.</p>
                 </div>
@@ -782,13 +785,13 @@
                 Devis gratuit sur chacune de ces communes.
             </p>
             <div class="zones-grid">
-                <a href="depannage-electrique-coutras.html" class="zone-link">⚡ Coutras</a>
-                <a href="depannage-electrique-libourne.html" class="zone-link">⚡ Libourne</a>
-                <a href="depannage-electrique-guitres.html" class="zone-link">⚡ Guitres</a>
-                <a href="depannage-electrique-montpon-menesterol.html" class="zone-link">⚡ Montpon-Ménestérol</a>
-                <a href="depannage-electrique-castillon-la-bataille.html" class="zone-link">⚡ Castillon-la-Bataille</a>
-                <a href="depannage-electrique-sainte-foy-la-grande.html" class="zone-link">⚡ Sainte-Foy-la-Grande</a>
-                <span class="zone-link" style="background:#f9f9f9; color:#999; border-color:#ddd; cursor:default;">📍 St Médard de Guizières</span>
+                <a href="depannage-electrique-coutras.html" class="zone-link"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Coutras</a>
+                <a href="depannage-electrique-libourne.html" class="zone-link"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Libourne</a>
+                <a href="depannage-electrique-guitres.html" class="zone-link"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Guitres</a>
+                <a href="depannage-electrique-montpon-menesterol.html" class="zone-link"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Montpon-Ménestérol</a>
+                <a href="depannage-electrique-castillon-la-bataille.html" class="zone-link"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Castillon-la-Bataille</a>
+                <a href="depannage-electrique-sainte-foy-la-grande.html" class="zone-link"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Sainte-Foy-la-Grande</a>
+                <span class="zone-link" style="background:#f9f9f9; color:#999; border-color:#ddd; cursor:default;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> St Médard de Guizières</span>
                 <span class="zone-link" style="background:#f9f9f9; color:#999; border-color:#ddd; cursor:default;">+ 50 km à la ronde</span>
             </div>
         </div>
@@ -798,7 +801,7 @@
     <div class="cta-section">
         <h2>Demandez Votre Devis Gratuit</h2>
         <p>Denis MERIOT se déplace chez vous, évalue vos besoins et vous remet un devis détaillé, sans engagement.</p>
-        <a href="tel:0695100823" class="cta-urgent">📞 Appeler le 06 95 10 08 23</a>
+        <a href="tel:0695100823" class="cta-urgent"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Appeler le 06 95 10 08 23</a>
         <p style="margin-top:1.5rem; font-size:1rem; opacity:0.8;">Disponible 24h/24 - 7j/7 · Dépannage urgent sans supplément caché</p>
     </div>
 
@@ -812,5 +815,6 @@
     <script src="/js/faq.js" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
     <script src="/js/reveal.js" defer></script>
+    <script src="/js/pictos.js?v=2" defer></script>
 </body>
 </html>
