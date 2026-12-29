@@ -2720,10 +2720,13 @@
     <!-- Fils électriques (motif du site) -->
     <link rel="stylesheet" href="/css/fils.css?v=2">
     <!-- Thème « bâche » : désactivé par défaut, activé par l'interrupteur de design (js/theme-switch.js) -->
+    <link rel="stylesheet" href="/css/pictos.css?v=1">
     <link rel="stylesheet" href="/css/theme-bache.css?v=3" id="theme-bache" disabled>
     <script src="/js/theme-switch.js?v=3"></script>
 </head>
 <body>
+    <!-- Pictogrammes au trait (univers « Le fil »), utilisés par <use href="#t-…"> -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="t-ampoule" viewBox="8 5 32 32"><path d="M19.5 27.5c0-3.5-4.5-4.7-4.5-10a9 9 0 0 1 18 0c0 5.3-4.5 6.5-4.5 10z"/><path d="M20.5 32h7"/></symbol><symbol id="t-bas" viewBox="8 5 32 32"><path d="M24 10v22M15.5 24 24 32.5 32.5 24"/></symbol><symbol id="t-bouclier" viewBox="8 5 32 32"><path d="M24 9.5 34 13v8.5c0 6-4.5 10-10 12.3-5.5-2.3-10-6.3-10-12.3V13z"/><path d="m19.3 21.3 3.5 3.5 6.2-7"/></symbol><symbol id="t-bulle" viewBox="8 5 32 32"><path d="M12.5 11h23v16H24l-6.5 6v-6h-5z"/><path d="M18 19h12"/></symbol><symbol id="t-cadenas" viewBox="8 5 32 32"><rect x="13" y="19.5" width="22" height="14" rx="3"/><path d="M17.5 19v-3.5a6.5 6.5 0 0 1 13 0V19M24 25v3.5"/></symbol><symbol id="t-cle" viewBox="8 5 32 32"><g transform="translate(11 8.5) scale(1.08)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></symbol><symbol id="t-danger" viewBox="8 5 32 32"><path d="M24 10 36.5 32h-25z"/><path d="M24 17.5v6M24 27.6v.1"/></symbol><symbol id="t-devis" viewBox="8 5 32 32"><path d="M15.5 9.5h11.5l5.5 5.5v18.5h-17zM20 19.5h8M20 24h8M20 28.5h4.5"/></symbol><symbol id="t-eclair" viewBox="8 5 32 32"><path d="M28 9 16.5 22.5h14L24 33"/></symbol><symbol id="t-etoile" viewBox="8 5 32 32"><path d="m24 9.5 4 8.3 9 1.2-6.6 6.3 1.6 9-8-4.4-8 4.4 1.6-9L11 19l9-1.2z" fill="currentColor"/></symbol><symbol id="t-euro" viewBox="8 5 32 32"><path d="M32 13.5A10.5 10.5 0 1 0 32 29.5M12 19.3h14M12 23.7h12.5"/></symbol><symbol id="t-horloge" viewBox="8 5 32 32"><circle cx="24" cy="21.5" r="11.5"/><path d="M24 14.5v7l5 3.3"/></symbol><symbol id="t-lieu" viewBox="8 5 32 32"><path d="M24 33.5s-9.5-7.5-9.5-14.8a9.5 9.5 0 0 1 19 0c0 7.3-9.5 14.8-9.5 14.8z"/><circle cx="24" cy="18.7" r="3"/></symbol><symbol id="t-livre" viewBox="8 5 32 32"><path d="M24 14c-3-2.5-7-3-12-3v18.5c5 0 9 .5 12 3 3-2.5 7-3 12-3V11c-5 0-9 .5-12 3zM24 14v18"/></symbol><symbol id="t-loupe" viewBox="8 5 32 32"><circle cx="22" cy="19.5" r="8.5"/><path d="m28.3 25.8 7 7"/></symbol><symbol id="t-mail" viewBox="8 5 32 32"><rect x="10.5" y="12" width="27" height="19" rx="3"/><path d="m11.5 14 12.5 9.5L36.5 14"/></symbol><symbol id="t-maison" viewBox="8 5 32 32"><path d="M11.5 22 24 11l12.5 11"/><path d="M15.5 19.5V33h17V19.5"/></symbol><symbol id="t-solaire" viewBox="8 5 32 32"><path d="M16 20h16l4 13H12zM24 20v13M14 26.5h20"/><path d="M19.5 14.5a4.5 4.5 0 0 1 9 0M24 6.8v-.1M15.5 10.5l.1.1M32.5 10.5l-.1.1"/></symbol><symbol id="t-telephone" viewBox="8 5 32 32"><path d="M34.5 26.6v3.3a2.2 2.2 0 0 1-2.4 2.2 21.5 21.5 0 0 1-9.4-3.3 21.2 21.2 0 0 1-6.5-6.5A21.5 21.5 0 0 1 12.9 12.8a2.2 2.2 0 0 1 2.2-2.4h3.3a2.2 2.2 0 0 1 2.2 1.9c.1 1 .4 2 .7 3a2.2 2.2 0 0 1-.5 2.3l-1.4 1.4a17.5 17.5 0 0 0 6.5 6.5l1.4-1.4a2.2 2.2 0 0 1 2.3-.5c1 .3 2 .6 3 .7a2.2 2.2 0 0 1 1.9 2.3z"/><path d="M27 10a8.5 8.5 0 0 1 8 8M27 14.8a4 4 0 0 1 3.3 3.3"/></symbol><symbol id="t-video" viewBox="8 5 32 32"><rect x="10" y="13" width="19" height="17" rx="3"/><path d="m29 19.5 8.5-4.5v13l-8.5-4.5z"/></symbol><symbol id="t-voiture" viewBox="8 5 32 32"><path d="M12 31v-7.5l3.7-9.5h16.6l3.7 9.5V31zM12.5 23h23"/><path d="M17 27.2h1.5M29.5 27.2H31"/></symbol></svg>
     <header>
         <nav>
             <div class="logo-section">
@@ -2751,7 +2754,7 @@
                 <li><a href="#galerie">Réalisations</a></li>
                 <li><a href="conseils/">Conseils</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="tarifs-devis.html" style="background:#ff3333; color:white; padding:0.3rem 0.9rem; border-radius:20px; font-size:0.85rem; font-weight:bold; white-space:nowrap; display:inline-block;">💶 Tarifs</a></li>
+                <li><a href="tarifs-devis.html" style="background:#ff3333; color:white; padding:0.3rem 0.9rem; border-radius:20px; font-size:0.85rem; font-weight:bold; white-space:nowrap; display:inline-block;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-euro"/></svg> Tarifs</a></li>
             </ul>
         </nav>
     </header>
@@ -2775,46 +2778,46 @@
             <div class="hero-main-lit">
             <div class="danger-label-wrapper">
                 <div class="danger-label">
-                    <span>⚠️</span>
+                    <span><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-danger"/></svg></span>
                     <span>DANGER - NE PAS TOUCHER</span>
-                    <span>⚡</span>
+                    <span><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg></span>
                 </div>
-                <div class="pointer-down">👇</div>
+                <div class="pointer-down"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bas"/></svg></div>
             </div>
 
             <h1 id="mainTitle">Électricien à St Médard de Guizières</h1>
 
             <nav class="hero-services" aria-label="Services principaux">
                 <a href="renovation-electrique.html" class="hero-service-pill">
-                    <span class="pill-icon" aria-hidden="true">🔧</span>
+                    <span class="pill-icon" aria-hidden="true"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" alt="" width="40" height="40"></span>
                     <span class="pill-label">Rénovation</span>
                 </a>
                 <a href="#services" class="hero-service-pill">
-                    <span class="pill-icon" aria-hidden="true">⚡</span>
+                    <span class="pill-icon" aria-hidden="true"><img class="picto3d" data-picto="prise" src="/pictos/prise.webp" alt="" width="40" height="40"></span>
                     <span class="pill-label">Installation</span>
                 </a>
                 <a href="depannage-urgent.html" class="hero-service-pill">
-                    <span class="pill-icon" aria-hidden="true">🚨</span>
+                    <span class="pill-icon" aria-hidden="true"><img class="picto3d" data-picto="cle" src="/pictos/cle.webp" alt="" width="40" height="40"></span>
                     <span class="pill-label">Dépannage</span>
                 </a>
             </nav>
 
 
             <div class="experience">
-                ⭐ 25 ans d'expérience à votre service
+                <svg class="trait" aria-hidden="true" focusable="false"><use href="#t-etoile"/></svg> 25 ans d'expérience à votre service
             </div>
 
             <div class="usps">
                 <div class="usp-item">
-                    <span class="icon">⚡</span>
+                    <span class="icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg></span>
                     <span>Intervention rapide</span>
                 </div>
                 <div class="usp-item">
-                    <span class="icon">✅</span>
+                    <span class="icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg></span>
                     <span>Normes NF C 15-100</span>
                 </div>
                 <div class="usp-item">
-                    <span class="icon">💰</span>
+                    <span class="icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-euro"/></svg></span>
                     <span>Devis gratuit</span>
                 </div>
             </div>
@@ -2830,7 +2833,7 @@
 
             <div class="cta-group">
                 <a href="tel:0695100823" class="cta-button cta-primary">
-                    <span class="cta-icon">📞</span>
+                    <span class="cta-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg></span>
                     <span>
                         Panne urgente
                         <span class="phone-number">06 95 10 08 23</span>
@@ -3084,22 +3087,22 @@
         <div class="diagnostic-layout" data-diagnostic>
             <div class="diagnostic-choices" role="tablist" aria-label="Votre situation" aria-orientation="vertical">
                 <button type="button" class="diagnostic-choice" role="tab" id="diag-tab-coupure" aria-controls="diag-panel-coupure" aria-selected="true">
-                    <span class="diagnostic-choice-icon" aria-hidden="true">🔌</span>
+                    <span class="diagnostic-choice-icon" aria-hidden="true"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="48" height="48"></span>
                     <span class="diagnostic-choice-label">Plus de courant dans toute la maison</span>
                     <span class="diagnostic-choice-arrow" aria-hidden="true">→</span>
                 </button>
                 <button type="button" class="diagnostic-choice" role="tab" id="diag-tab-disjoncteur" aria-controls="diag-panel-disjoncteur" aria-selected="false">
-                    <span class="diagnostic-choice-icon" aria-hidden="true">⚡</span>
+                    <span class="diagnostic-choice-icon" aria-hidden="true"><img class="picto3d" data-picto="eclair" src="/pictos/eclair.webp" loading="lazy" alt="" width="48" height="48"></span>
                     <span class="diagnostic-choice-label">Le disjoncteur saute sans arrêt</span>
                     <span class="diagnostic-choice-arrow" aria-hidden="true">→</span>
                 </button>
                 <button type="button" class="diagnostic-choice" role="tab" id="diag-tab-prise" aria-controls="diag-panel-prise" aria-selected="false">
-                    <span class="diagnostic-choice-icon" aria-hidden="true">💡</span>
+                    <span class="diagnostic-choice-icon" aria-hidden="true"><img class="picto3d" data-picto="ampoule" src="/pictos/ampoule.webp" loading="lazy" alt="" width="48" height="48"></span>
                     <span class="diagnostic-choice-label">Une prise ou une lumière ne marche plus</span>
                     <span class="diagnostic-choice-arrow" aria-hidden="true">→</span>
                 </button>
                 <button type="button" class="diagnostic-choice" role="tab" id="diag-tab-brule" aria-controls="diag-panel-brule" aria-selected="false">
-                    <span class="diagnostic-choice-icon" aria-hidden="true">🔥</span>
+                    <span class="diagnostic-choice-icon" aria-hidden="true"><img class="picto3d" data-picto="flamme" src="/pictos/flamme.webp" loading="lazy" alt="" width="48" height="48"></span>
                     <span class="diagnostic-choice-label">Odeur de brûlé ou prise qui chauffe</span>
                     <span class="diagnostic-choice-arrow" aria-hidden="true">→</span>
                 </button>
@@ -3147,7 +3150,7 @@
                 </div>
 
                 <a href="tel:0695100823" class="diagnostic-call">
-                    <span class="diagnostic-call-icon" aria-hidden="true">📞</span>
+                    <span class="diagnostic-call-icon" aria-hidden="true"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg></span>
                     <span>Dépannage 24h/24 – 7j/7<span class="diagnostic-call-number">06 95 10 08 23</span></span>
                 </a>
                 <p class="diagnostic-note">Ces vérifications simples ne remplacent pas un diagnostic. Au moindre doute, ne démontez rien et appelez-moi.</p>
@@ -3216,7 +3219,7 @@
              data-court = nom court écrit sous le disjoncteur ; data-calibre = calibre gravé dessus (décoratif). -->
         <div class="services-grid">
             <div class="service-card animate-on-scroll" data-court="Dépannage" data-calibre="C16">
-                <div class="service-icon">🚨</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="cle" src="/pictos/cle.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Dépannage Urgent 24h/24</h3>
                 <p>Intervention rapide pour tous vos problèmes électriques : pannes, disjoncteurs, courts-circuits. Disponible 24h/24 et 7j/7.</p>
                 <a href="depannage-urgent.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
@@ -3229,7 +3232,7 @@
                 </div>
             </div>
             <div class="service-card animate-on-scroll" data-court="Rénovation" data-calibre="C16">
-                <div class="service-icon">🔧</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="maison" src="/pictos/maison.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Rénovation & Mise aux Normes</h3>
                 <p>Rénovation électrique complète et mise en conformité NF C 15-100. Installation vétuste, diagnostic, mise en sécurité.</p>
                 <a href="renovation-electrique.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
@@ -3244,31 +3247,31 @@
                 </div>
             </div>
             <div class="service-card animate-on-scroll" data-court="Tableau" data-calibre="C20">
-                <div class="service-icon">⚡</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="disjoncteur" src="/pictos/disjoncteur.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Installation Tableau Électrique</h3>
                 <p>Installation de tableaux électriques neufs aux normes. Protection différentielle, disjoncteurs, conformité garantie.</p>
                 <a href="installation-tableau.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
             </div>
             <div class="service-card animate-on-scroll" data-court="Solaire" data-calibre="C20">
-                <div class="service-icon">☀️</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="solaire" src="/pictos/solaire.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Installation Panneaux Photovoltaïques</h3>
                 <p>Raccordement électrique et mise en service de panneaux solaires. Câblage DC/AC, onduleur, tableau de protection, conformité garantie.</p>
                 <a href="installation-panneaux-photovoltaiques.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
             </div>
             <div class="service-card animate-on-scroll" data-court="Borne VE" data-calibre="C40">
-                <div class="service-icon">🚗</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="voiture" src="/pictos/voiture.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Prise pour Véhicule Électrique</h3>
                 <p>Installation de prise renforcée ou borne de recharge (wallbox) pour voiture électrique. Circuit dédié, sécurité maximale.</p>
                 <a href="installation-prise-vehicule-electrique.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
             </div>
             <div class="service-card animate-on-scroll" data-court="Clim" data-calibre="C20">
-                <div class="service-icon">❄️</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="clim" src="/pictos/clim.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Installation de Climatisation</h3>
                 <p>Ligne dédiée, protection au tableau et raccordement de votre clim monosplit ou multisplit, en coordination avec un frigoriste certifié.</p>
                 <a href="installation-climatisation.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
             </div>
             <div class="service-card animate-on-scroll" data-court="Caméras" data-calibre="C10">
-                <div class="service-icon">📷</div>
+                <div class="service-icon" aria-hidden="true"><img class="picto3d" data-picto="camera" src="/pictos/camera.webp" loading="lazy" alt="" width="96" height="96"></div>
                 <h3>Installation Caméras de Sécurité</h3>
                 <p>Câblage et installation électrique de votre système de vidéosurveillance. Caméras IP, analogiques ou WiFi, intérieur et extérieur.</p>
                 <a href="installation-cameras-securite.html" style="display: inline-block; margin-top: 1rem; color: #ff3333; text-decoration: none; font-weight: bold;">En savoir plus →</a>
@@ -3285,7 +3288,7 @@
                     <img src="installation-borne-recharge-legrand-garage.webp" alt="Borne de recharge Legrand 7,4 kW posée dans un garage à Porchères par Red Den Connexion" loading="lazy" width="900" height="1600" style="object-position: center 58%;">
                 </div>
                 <div class="gallery-content">
-                    <span class="gallery-badge">🆕 DERNIER CHANTIER</span>
+                    <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-etoile"/></svg> DERNIER CHANTIER</span>
                     <h3 class="gallery-title">Borne de recharge Legrand 7,4&nbsp;kW</h3>
                     <p class="gallery-description">Pose d'une borne de recharge pour véhicule électrique dans le garage d'une maison à Porchères. Circuit dédié depuis le tableau et câbles protégés sous conduits.</p>
                     <ul class="gallery-benefits">
@@ -3295,10 +3298,10 @@
                         <li>Posée par un électricien qualifié IRVE P1</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Porchères</span>
-                        <span class="gallery-duration">⏱️ ½ journée</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Porchères</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> ½ journée</span>
                     </div>
-                    <a href="realisations/installation-borne-recharge-legrand-porcheres.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';">📋 Étude de cas complète →</a>
+                    <a href="realisations/installation-borne-recharge-legrand-porcheres.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Étude de cas complète →</a>
                 </div>
             </div>
 
@@ -3311,7 +3314,7 @@
                     </div>
                 </div>
                 <div class="gallery-content">
-                    <span class="gallery-badge">🔧 MISE AUX NORMES</span>
+                    <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg> MISE AUX NORMES</span>
                     <h3 class="gallery-title">Avant / Après : Remplacement d'un tableau à fusibles porcelaine</h3>
                     <p class="gallery-description">Dépose de trois anciens panneaux de porte-fusibles en porcelaine et remplacement par un tableau triphasé neuf de 4 rangées à Bonzac : 32 circuits identifiés, repris et repérés.</p>
                     <ul class="gallery-benefits">
@@ -3321,10 +3324,10 @@
                         <li>Parafoudre et départs climatisation en attente</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Bonzac</span>
-                        <span class="gallery-duration">⏱️ 2 jours</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Bonzac</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> 2 jours</span>
                     </div>
-                    <a href="realisations/remplacement-tableau-fusibles-porcelaine-bonzac.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';">📋 Étude de cas complète →</a>
+                    <a href="realisations/remplacement-tableau-fusibles-porcelaine-bonzac.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Étude de cas complète →</a>
                 </div>
             </div>
 
@@ -3348,10 +3351,10 @@
                                     <li>Sécurité optimale garantie</li>
                                 </ul>
                                 <div class="gallery-footer">
-                                    <span class="gallery-location">📍 Coutras</span>
-                                    <span class="gallery-duration">🎬 Voir la vidéo</span>
+                                    <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Coutras</span>
+                                    <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-video"/></svg> Voir la vidéo</span>
                                 </div>
-                                <a href="realisations/renovation-tableau-electrique-coutras.html" onclick="event.stopPropagation();" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';">📋 Étude de cas complète →</a>
+                                <a href="realisations/renovation-tableau-electrique-coutras.html" onclick="event.stopPropagation();" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Étude de cas complète →</a>
                             </div>
                         </div>
                     </div>
@@ -3372,7 +3375,7 @@
                                 <div class="play-overlay">▶</div>
                             </div>
                             <div class="gallery-content">
-                                <span class="gallery-badge">🔧 DÉPANNAGE</span>
+                                <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-cle"/></svg> DÉPANNAGE</span>
                                 <h3 class="gallery-title">Dépannage interrupteurs différentiels</h3>
                                 <p class="gallery-description">Correction d'une installation après l'ajout d'interrupteurs différentiels par un autre électricien. Diagnostic et remise en conformité.</p>
                                 <ul class="gallery-benefits">
@@ -3382,8 +3385,8 @@
                                     <li>Fin des disjonctions intempestives</li>
                                 </ul>
                                 <div class="gallery-footer">
-                                    <span class="gallery-location">📍 Gironde</span>
-                                    <span class="gallery-duration">🎬 Voir la vidéo</span>
+                                    <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Gironde</span>
+                                    <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-video"/></svg> Voir la vidéo</span>
                                 </div>
                             </div>
                         </div>
@@ -3411,8 +3414,8 @@
                         <li>Prêt pour certification Consuel</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Libourne</span>
-                        <span class="gallery-duration">⏱️ 3 jours</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Libourne</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> 3 jours</span>
                     </div>
                 </div>
             </div>
@@ -3423,7 +3426,7 @@
                     <picture><source srcset="filspriseancienne.webp" type="image/webp"><img src="filspriseancienne.jpg" alt="Rénovation électrique et mise aux normes d'installation ancienne" loading="lazy" width="800" height="800"></picture>
                 </div>
                 <div class="gallery-content">
-                    <span class="gallery-badge">⚡ MISE AUX NORMES</span>
+                    <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg> MISE AUX NORMES</span>
                     <h3 class="gallery-title">Rénovation installation vétuste</h3>
                     <p class="gallery-description">Mise aux normes d'une installation électrique ancienne avec câblage obsolète. Remplacement complet pour sécurité maximale.</p>
                     <ul class="gallery-benefits">
@@ -3433,8 +3436,8 @@
                         <li>Tranquillité d'esprit assurée</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Guitres</span>
-                        <span class="gallery-duration">⏱️ 2 jours</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Guitres</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> 2 jours</span>
                     </div>
                 </div>
             </div>
@@ -3448,7 +3451,7 @@
                     </div>
                 </div>
                 <div class="gallery-content">
-                    <span class="gallery-badge">🔧 MISE AUX NORMES</span>
+                    <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg> MISE AUX NORMES</span>
                     <h3 class="gallery-title">Avant / Après : Remplacement porte-fusibles</h3>
                     <p class="gallery-description">Modernisation d'un tableau électrique à Montpon-Ménestérol : remplacement des anciens porte-fusibles par des disjoncteurs divisionnaires.</p>
                     <ul class="gallery-benefits">
@@ -3458,10 +3461,10 @@
                         <li>Sécurité renforcée pour toute la famille</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Montpon-Ménestérol</span>
-                        <span class="gallery-duration">⏱️ Demi-journée</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Montpon-Ménestérol</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> Demi-journée</span>
                     </div>
-                    <a href="realisations/modernisation-porte-fusibles-montpon.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';">📋 Étude de cas complète →</a>
+                    <a href="realisations/modernisation-porte-fusibles-montpon.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Étude de cas complète →</a>
                 </div>
             </div>
 
@@ -3471,7 +3474,7 @@
                     <picture><source srcset="panneauxphotovoltaiques.webp" type="image/webp"><img src="panneauxphotovoltaiques.jpg" alt="Installation photovoltaïque 18 kWc avec onduleur hybride et rack batteries 50 kWh à Laruscade" loading="lazy" width="900" height="403"></picture>
                 </div>
                 <div class="gallery-content">
-                    <span class="gallery-badge">☀️ PHOTOVOLTAÏQUE</span>
+                    <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-solaire"/></svg> PHOTOVOLTAÏQUE</span>
                     <h3 class="gallery-title">Installation Solaire 18 kWc – Onduleur Hybride &amp; Batteries</h3>
                     <p class="gallery-description">Pose et raccordement de panneaux photovoltaïques 18 kWc sur toiture métallique, connectés à un onduleur hybride avec rack de batteries 50 kWh pour une autonomie maximale.</p>
                     <ul class="gallery-benefits">
@@ -3481,10 +3484,10 @@
                         <li>Pose et raccordement complets</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Laruscade</span>
-                        <span class="gallery-duration">⚡ Énergie renouvelable</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Laruscade</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-solaire"/></svg> Énergie renouvelable</span>
                     </div>
-                    <a href="realisations/installation-photovoltaique-laruscade.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';">📋 Étude de cas complète →</a>
+                    <a href="realisations/installation-photovoltaique-laruscade.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Étude de cas complète →</a>
                 </div>
             </div>
             <!-- Réalisation 8 : Électrification de volets roulants - Cenon -->
@@ -3493,7 +3496,7 @@
                     <img src="electrification-volets-cenon.jpg" alt="Électrification de 4 volets roulants par Red Den Connexion à Cenon" loading="lazy" width="800" height="600">
                 </div>
                 <div class="gallery-content">
-                    <span class="gallery-badge">🪟 ÉLECTRIFICATION</span>
+                    <span class="gallery-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-maison"/></svg> ÉLECTRIFICATION</span>
                     <h3 class="gallery-title">Électrification de 4 volets roulants</h3>
                     <p class="gallery-description">Motorisation et raccordement de 4 volets roulants dans une maison à Cenon. Pose des moteurs tubulaires, câblage encastré et commandes individuelles aux normes.</p>
                     <ul class="gallery-benefits">
@@ -3503,16 +3506,16 @@
                         <li>Prêt pour commande centralisée ou domotique</li>
                     </ul>
                     <div class="gallery-footer">
-                        <span class="gallery-location">📍 Cenon</span>
-                        <span class="gallery-duration">⏱️ 2 jours</span>
+                        <span class="gallery-location"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Cenon</span>
+                        <span class="gallery-duration"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> 2 jours</span>
                     </div>
-                    <a href="realisations/electrification-volets-cenon.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';">📋 Étude de cas complète →</a>
+                    <a href="realisations/electrification-volets-cenon.html" style="display:block; margin-top: 0.8rem; padding: 0.6rem 0.9rem; background: #fff; border: 2px solid #ff3333; border-radius: 8px; color: #ff3333; text-decoration: none; font-weight: bold; text-align: center; font-size: 0.95rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';this.style.color='white';" onmouseout="this.style.background='#fff';this.style.color='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Étude de cas complète →</a>
                 </div>
             </div>
         </div>
         <button type="button" class="gallery-more" id="galleryMore" aria-controls="galleryGrid" aria-expanded="false">Voir les autres réalisations ↓</button>
         <div style="text-align: center; margin-top: 2.5rem;">
-            <a href="realisations/" style="display: inline-block; background: #1a1a1a; color: white; padding: 0.9rem 2rem; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';" onmouseout="this.style.background='#1a1a1a';">📋 Voir toutes mes études de cas →</a>
+            <a href="realisations/" style="display: inline-block; background: #1a1a1a; color: white; padding: 0.9rem 2rem; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1rem; transition: all 0.25s;" onmouseover="this.style.background='#ff3333';" onmouseout="this.style.background='#1a1a1a';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Voir toutes mes études de cas →</a>
         </div>
     </section>
 
@@ -3593,16 +3596,16 @@
     <section id="zone" class="zone">
         <div class="zone-content">
             <h2 class="animate-on-scroll">Zone d'Intervention de Votre Électricien</h2>
-            <p class="animate-on-scroll">📍 Basé à St Médard de Guizières · 17 communes à moins de 45 min de route</p>
+            <p class="animate-on-scroll"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Basé à St Médard de Guizières · 17 communes à moins de 45 min de route</p>
 
             <!-- La carte à gauche, le tableau des départs à droite (js/zone.js). -->
             <div class="zone-layout">
             <!-- Carte interactive avec popups photo -->
             <div class="map-wrapper animate-on-scroll">
-                <div class="map-info-badge">⚡ Intervention rapide 24h/24</div>
+                <div class="map-info-badge"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Intervention rapide 24h/24</div>
                 <div id="map"></div>
                 <div class="map-legend">
-                    <h4>🗺️ Légende</h4>
+                    <h4><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Légende</h4>
                     <div class="map-legend-item">
                         <div class="legend-marker-main"></div>
                         <span>Red Den Connexion</span>
@@ -3774,7 +3777,7 @@
                 Et toutes les communes environnantes en Gironde et Dordogne · Service 24h/24, 7j/7
             </p>
             <p style="margin-top: 1.2rem; text-align: center;">
-                <a href="tarifs-devis.html" style="display: inline-block; background: #ff3333; color: white; padding: 0.85rem 2rem; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.05rem; transition: background 0.3s;" onmouseover="this.style.background='#cc0000';" onmouseout="this.style.background='#ff3333';">💶 Voir les Tarifs &amp; Demander un Devis Gratuit</a>
+                <a href="tarifs-devis.html" style="display: inline-block; background: #ff3333; color: white; padding: 0.85rem 2rem; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.05rem; transition: background 0.3s;" onmouseover="this.style.background='#cc0000';" onmouseout="this.style.background='#ff3333';"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-euro"/></svg> Voir les Tarifs &amp; Demander un Devis Gratuit</a>
             </p>
         </div>
     </section>
@@ -4046,7 +4049,7 @@
 
     <footer>
         <p>&copy; 2026 Red Den Connexion - Tous droits r&eacute;serv&eacute;s</p>
-        <p style="margin-top: 0.5rem; opacity: 0.85; font-size: 0.95rem;">📞 <a href="tel:0695100823" style="color: #ff9999;">06 95 10 08 23</a> | 📧 <a href="mailto:reddenconnexion@gmail.com" style="color: #ff9999;">reddenconnexion@gmail.com</a></p>
+        <p style="margin-top: 0.5rem; opacity: 0.85; font-size: 0.95rem;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> <a href="tel:0695100823" style="color: #ff9999;">06 95 10 08 23</a> | <svg class="trait" aria-hidden="true" focusable="false"><use href="#t-mail"/></svg> <a href="mailto:reddenconnexion@gmail.com" style="color: #ff9999;">reddenconnexion@gmail.com</a></p>
         <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; align-items: center;">
             <a href="https://www.facebook.com/profile.php?id=61580282652670" target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center; gap: 0.4rem; color: #ff9999; transition: transform 0.3s;" title="Facebook" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -4069,7 +4072,7 @@
         <div style="margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid #333;">
             <a href="https://g.page/r/Cd-M3iSxzhgcEBM/review" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 0.5rem; color: #fbbf24; text-decoration: none; font-size: 0.9rem; font-weight: 600; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
                 <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
-                ⭐ Laisser un avis Google
+                <svg class="trait" aria-hidden="true" focusable="false"><use href="#t-etoile"/></svg> Laisser un avis Google
             </a>
         </div>
         <p style="margin-top: 0.5rem; opacity: 0.5; font-size: 0.8rem;"><a href="a-propos.html" style="color: #ff9999; text-decoration: none;">À propos</a> | <a href="mentions-legales.html" style="color: #ff9999; text-decoration: none;">Mentions légales</a> | <a href="confidentialite.html" style="color: #ff9999; text-decoration: none;">Politique de confidentialité</a></p>
@@ -4077,14 +4080,14 @@
 
     <nav class="mobile-call-bar" aria-label="Contact rapide">
         <a href="tel:0695100823" aria-label="Appeler Red Den Connexion au 06 95 10 08 23">
-            <span class="mcb-icon" aria-hidden="true">📞</span>
+            <span class="mcb-icon" aria-hidden="true"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg></span>
             <span>
                 Appeler
                 <span class="mcb-label-sub">06 95 10 08 23</span>
             </span>
         </a>
         <a href="#contact" aria-label="Aller au formulaire de devis">
-            <span class="mcb-icon" aria-hidden="true">✉️</span>
+            <span class="mcb-icon" aria-hidden="true"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-mail"/></svg></span>
             <span>
                 Devis
                 <span class="mcb-label-sub">Réponse rapide</span>
@@ -4542,7 +4545,7 @@
                     justify-content: center;
                     font-size: 22px;
                     animation: marker-pulse 2s infinite;
-                ">⚡</div>`,
+                "><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg></div>`,
                 iconSize: [44, 44],
                 iconAnchor: [22, 22]
             });
@@ -4562,26 +4565,26 @@
             mainMarker.bindPopup(`
                 <div style="padding: 0; min-width: 280px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
                     <div style="background: linear-gradient(135deg, #ff3333, #cc0000); color: white; padding: 18px; text-align: center; border-radius: 15px 15px 0 0;">
-                        <div style="font-size: 24px; margin-bottom: 5px;">⚡</div>
+                        <div style="font-size: 24px; margin-bottom: 5px;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg></div>
                         <strong style="font-size: 18px; display: block;">Red Den Connexion</strong>
                         <span style="font-size: 12px; opacity: 0.9;">Électricien Professionnel</span>
                     </div>
                     <div style="padding: 15px; background: white;">
                         <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #eee;">
-                            <div style="font-weight: 600; color: #333; margin-bottom: 4px;">📍 Adresse</div>
+                            <div style="font-weight: 600; color: #333; margin-bottom: 4px;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> Adresse</div>
                             <div style="color: #666; font-size: 13px;">13 rue Robert Boulin<br>33230 St Médard de Guizières</div>
                             <a href="depannage-electrique-saint-medard-de-guizieres.html" style="display:inline-block; margin-top:6px; color:#ff3333; text-decoration:underline; font-size:12px; font-weight:600;">Votre électricien à St Médard de Guizières →</a>
                         </div>
                         <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #eee;">
-                            <div style="font-weight: 600; color: #333; margin-bottom: 4px;">📞 Téléphone</div>
+                            <div style="font-weight: 600; color: #333; margin-bottom: 4px;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Téléphone</div>
                             <a href="tel:0695100823" style="color: #ff3333; text-decoration: none; font-weight: bold; font-size: 16px;">06 95 10 08 23</a>
                         </div>
                         <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #eee;">
-                            <div style="font-weight: 600; color: #333; margin-bottom: 4px;">🕐 Disponibilité</div>
+                            <div style="font-weight: 600; color: #333; margin-bottom: 4px;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg> Disponibilité</div>
                             <div style="color: #28a745; font-size: 13px; font-weight: 600;">24h/24 - 7j/7 • Urgences</div>
                         </div>
                         <div style="margin-bottom: 15px;">
-                            <div style="font-weight: 600; color: #333; margin-bottom: 8px;">✅ Certifications</div>
+                            <div style="font-weight: 600; color: #333; margin-bottom: 8px;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg> Certifications</div>
                             <div style="display: flex; flex-wrap: wrap; gap: 5px;">
                                 <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 8px; border-radius: 12px; font-size: 11px;">Qualifelec</span>
                                 <span style="background: #e3f2fd; color: #1565c0; padding: 4px 8px; border-radius: 12px; font-size: 11px;">NF C 15-100</span>
@@ -4589,7 +4592,7 @@
                             </div>
                         </div>
                         <a href="${gmbLink}" target="_blank" rel="noopener" style="display: block; background: linear-gradient(135deg, #4285f4, #1a73e8); color: white; padding: 12px; border-radius: 10px; text-decoration: none; font-size: 14px; font-weight: 600; text-align: center;">
-                            ⭐ Voir mes avis Google
+                            <svg class="trait" aria-hidden="true" focusable="false"><use href="#t-etoile"/></svg> Voir mes avis Google
                         </a>
                     </div>
                 </div>
@@ -4641,21 +4644,21 @@
                            <img src="${city.photo}" alt="Chantier électrique à ${city.name}" loading="lazy" width="320" height="180" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
                            <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,0.78) 100%);"></div>
                            <div style="position:absolute;left:12px;right:12px;bottom:10px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,0.5);">
-                               <div style="font-size:15px;font-weight:800;line-height:1.15;">📍 ${city.name}</div>
+                               <div style="font-size:15px;font-weight:800;line-height:1.15;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> ${city.name}</div>
                                ${city.caption ? `<div style="font-size:11.5px;opacity:0.92;margin-top:2px;font-weight:500;">${city.caption}</div>` : ''}
                            </div>
-                           <div style="position:absolute;top:10px;left:10px;background:rgba(0,0,0,0.7);color:#fff;padding:3px 9px;border-radius:12px;font-size:11px;font-weight:700;backdrop-filter:blur(4px);">🚗 ${driveTxt}</div>
+                           <div style="position:absolute;top:10px;left:10px;background:rgba(0,0,0,0.7);color:#fff;padding:3px 9px;border-radius:12px;font-size:11px;font-weight:700;backdrop-filter:blur(4px);"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-voiture"/></svg> ${driveTxt}</div>
                        </div>`
-                    : `<div style="padding:14px 16px 0;font-weight:700;color:#cc0000;font-size:15px;">📍 ${city.name}</div>`;
+                    : `<div style="padding:14px 16px 0;font-weight:700;color:#cc0000;font-size:15px;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-lieu"/></svg> ${city.name}</div>`;
                 const pageBtn = city.page
-                    ? `<a href="${city.page}" style="display:block;flex:1;background:rgba(0,0,0,0.06);color:#cc0000;padding:9px 8px;border-radius:8px;text-decoration:none;font-weight:600;font-size:12.5px;text-align:center;border:1px solid rgba(204,0,0,0.25);">📄 Voir la page</a>`
+                    ? `<a href="${city.page}" style="display:block;flex:1;background:rgba(0,0,0,0.06);color:#cc0000;padding:9px 8px;border-radius:8px;text-decoration:none;font-weight:600;font-size:12.5px;text-align:center;border:1px solid rgba(204,0,0,0.25);"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-devis"/></svg> Voir la page</a>`
                     : '';
                 const popupHtml = `
                     <div style="min-width:280px;max-width:300px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;overflow:hidden;border-radius:14px;">
                         ${photoBlock}
                         <div style="display:flex;gap:6px;padding:10px;">
                             ${pageBtn}
-                            <a href="tel:0695100823" style="display:block;flex:1;background:linear-gradient(135deg,#ff3333,#cc0000);color:#fff;padding:9px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:12.5px;text-align:center;">📞 Appeler</a>
+                            <a href="tel:0695100823" style="display:block;flex:1;background:linear-gradient(135deg,#ff3333,#cc0000);color:#fff;padding:9px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:12.5px;text-align:center;"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-telephone"/></svg> Appeler</a>
                         </div>
                     </div>`;
                 rdcMarkers[city.name] = L.marker(city.coords, { icon: cityIcon })
@@ -4677,82 +4680,82 @@
         <div class="modal-content">
             <span class="close-modal" onclick="closeExperienceModal()">&times;</span>
             <div class="modal-header">
-                <div class="modal-icon">🏆</div>
+                <div class="modal-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg></div>
                 <h2>25 Ans d'Expérience en Électricité</h2>
                 <p class="modal-subtitle">Un quart de siècle d'expertise à votre service</p>
             </div>
 
             <div class="modal-body">
                 <div class="modal-section">
-                    <h3>💡 Les Qualités Acquises</h3>
+                    <h3><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-ampoule"/></svg> Les Qualités Acquises</h3>
                     <div class="qualities-grid">
                         <div class="quality-item">
-                            <strong>🔍 Diagnostic Expert</strong>
+                            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-loupe"/></svg> Diagnostic Expert</strong>
                             <p>Capacité à identifier rapidement l'origine de tout problème électrique, même les plus complexes</p>
                         </div>
                         <div class="quality-item">
-                            <strong>⚡ Maîtrise Technique</strong>
+                            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-cle"/></svg> Maîtrise Technique</strong>
                             <p>Connaissance approfondie des normes NF C 15-100 et des évolutions technologiques</p>
                         </div>
                         <div class="quality-item">
-                            <strong>🛡️ Sens de la Sécurité</strong>
+                            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg> Sens de la Sécurité</strong>
                             <p>25 ans sans incident grâce à une vigilance constante et des protocoles éprouvés</p>
                         </div>
                         <div class="quality-item">
-                            <strong>🎯 Efficacité Optimale</strong>
+                            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-eclair"/></svg> Efficacité Optimale</strong>
                             <p>Des interventions rapides et précises grâce à une expérience sur des milliers de chantiers</p>
                         </div>
                         <div class="quality-item">
-                            <strong>📚 Apprentissage Continu</strong>
+                            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg> Apprentissage Continu</strong>
                             <p>Formation permanente aux nouvelles technologies et réglementations</p>
                         </div>
                         <div class="quality-item">
-                            <strong>🤝 Relation Client</strong>
+                            <strong><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bulle"/></svg> Relation Client</strong>
                             <p>Une écoute attentive et des conseils personnalisés basés sur l'expérience</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="modal-section">
-                    <h3>✨ Ce Que Cela Vous Apporte</h3>
+                    <h3><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-etoile"/></svg> Ce Que Cela Vous Apporte</h3>
                     <div class="benefits-list">
                         <div class="benefit-item">
-                            <span class="benefit-icon">✅</span>
+                            <span class="benefit-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-bouclier"/></svg></span>
                             <div>
                                 <strong>Intervention Rapide et Efficace</strong>
                                 <p>Pas de tâtonnements : je sais exactement où chercher et comment résoudre votre problème</p>
                             </div>
                         </div>
                         <div class="benefit-item">
-                            <span class="benefit-icon">💰</span>
+                            <span class="benefit-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-euro"/></svg></span>
                             <div>
                                 <strong>Économies Garanties</strong>
                                 <p>Un diagnostic précis évite les réparations inutiles et les dépenses superflues</p>
                             </div>
                         </div>
                         <div class="benefit-item">
-                            <span class="benefit-icon">🔒</span>
+                            <span class="benefit-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-cadenas"/></svg></span>
                             <div>
                                 <strong>Sécurité Maximale</strong>
                                 <p>Installation aux normes et conseils avisés pour protéger votre famille et vos biens</p>
                             </div>
                         </div>
                         <div class="benefit-item">
-                            <span class="benefit-icon">⏱️</span>
+                            <span class="benefit-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-horloge"/></svg></span>
                             <div>
                                 <strong>Gain de Temps</strong>
                                 <p>L'expérience permet de réaliser en quelques heures ce qui prendrait des jours à d'autres</p>
                             </div>
                         </div>
                         <div class="benefit-item">
-                            <span class="benefit-icon">🎓</span>
+                            <span class="benefit-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-livre"/></svg></span>
                             <div>
                                 <strong>Conseils d'Expert</strong>
                                 <p>Des recommandations adaptées à votre situation basées sur des centaines de cas similaires</p>
                             </div>
                         </div>
                         <div class="benefit-item">
-                            <span class="benefit-icon">😌</span>
+                            <span class="benefit-icon"><svg class="trait" aria-hidden="true" focusable="false"><use href="#t-maison"/></svg></span>
                             <div>
                                 <strong>Tranquillité d'Esprit</strong>
                                 <p>La garantie d'un travail de qualité réalisé par un électricien fort de 25 ans de métier</p>
@@ -4793,6 +4796,7 @@
     <script src="/js/zone.js?v=1" defer></script>
     <script src="/js/before-after.js" defer></script>
     <script src="/js/showcase.js" defer></script>
+    <script src="/js/pictos.js?v=1" defer></script>
     <script src="/js/fil-progression.js?v=2" defer></script>
 </body>
 </html>
