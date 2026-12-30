@@ -1,7 +1,8 @@
 /*
  * Section « Ils Me Font Confiance » (avis clients)
  * ------------------------------------------------
- * Une photo de chantier à gauche ; à droite la note Google, puis les avis
+ * En haut, un avis mis en avant, toujours visible (.avis-vedette). Dessous :
+ * une photo de chantier à gauche ; à droite la note Google, puis les avis
  * affichés un par un. On passe de l'un à l'autre avec les boutons poussoirs,
  * les voyants, les flèches du clavier ou en balayant du doigt
  * (comportement dans js/avis.js).
@@ -15,6 +16,48 @@
 /* Police des chiffres (celle de la bâche), auto-hébergée : aucun appel à un serveur tiers. */
 @font-face { font-family: 'Fira Sans Condensed'; font-style: normal; font-weight: 800; font-display: swap; src: url('/fonts/fira-sans-condensed-800.woff2') format('woff2'); }
 @font-face { font-family: 'Fira Sans Condensed'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/fira-sans-condensed-900.woff2') format('woff2'); }
+
+/* ----- Avis mis en avant ----- */
+.avis-vedette {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1.1rem 1.5rem;
+    align-items: center;
+    margin: 2rem 0 0;
+    padding: 2rem 2.25rem;
+    border: 1px solid rgba(255, 51, 51, 0.55);
+    border-left: 6px solid #ff3333;
+    border-radius: 20px;
+    background: rgba(255, 51, 51, 0.09);
+    text-align: left;
+}
+
+.avis-vedette-titre {
+    margin: 0;
+    color: #fff;
+    font-family: 'Fira Sans Condensed', 'Arial Narrow', 'Segoe UI', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.avis-vedette blockquote {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: #e6e6e6;
+    font-size: 1.4rem;
+    line-height: 1.55;
+}
+
+.avis-vedette strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+.avis-vedette .avis-author {
+    grid-column: 1 / -1;
+    margin: 0;
+}
 
 .avis-layout {
     display: grid;
@@ -366,6 +409,22 @@
 }
 
 @media (max-width: 860px) {
+    .avis-vedette {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.8rem;
+        margin-top: 1.25rem;
+        padding: 1.4rem 1.2rem;
+        border-radius: 16px;
+    }
+
+    .avis-vedette-titre {
+        font-size: 1.3rem;
+    }
+
+    .avis-vedette blockquote {
+        font-size: 1.12rem;
+    }
+
     .avis-layout {
         grid-template-columns: minmax(0, 1fr);
         gap: 1.25rem;
