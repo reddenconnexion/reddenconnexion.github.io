@@ -35,9 +35,10 @@ test.describe('Avis clients', () => {
 
     test('chaque avis garde son texte et son auteur', async ({ page }) => {
         const authors = await page.$$eval('#avis .avis-slide .avis-author', els => els.map(el => el.firstChild.textContent.trim()));
-        expect(authors.sort()).toEqual([
-            'Aurélie Léglise', 'David Maugue', 'Florent Rodriguez',
-            'Happyfrenchbuddha 21stsanctuary', 'Mireille Flechard', 'Sylvia Randria',
+        // L'ordre compte : les dépannages passent en premier
+        expect(authors).toEqual([
+            'Mariette Benech', 'Tania De Sousa', 'Sandrine Petit',
+            'Jean-Daniel Faure', 'David Pires', 'Sylvia Randria',
         ]);
         const empty = await page.$$eval('#avis .avis-slide blockquote', els => els.filter(el => el.textContent.trim().length < 10).length);
         expect(empty).toBe(0);
