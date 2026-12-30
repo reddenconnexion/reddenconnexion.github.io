@@ -34,7 +34,7 @@ test.describe('Avis clients', () => {
     });
 
     test('chaque avis garde son texte et son auteur', async ({ page }) => {
-        const authors = await page.$$eval('#avis .avis-author', els => els.map(el => el.firstChild.textContent.trim()));
+        const authors = await page.$$eval('#avis .avis-slide .avis-author', els => els.map(el => el.firstChild.textContent.trim()));
         expect(authors.sort()).toEqual([
             'Aurélie Léglise', 'David Maugue', 'Florent Rodriguez',
             'Happyfrenchbuddha 21stsanctuary', 'Mireille Flechard', 'Sylvia Randria',
@@ -105,13 +105,21 @@ test.describe('Avis clients', () => {
 
     test('la note et les liens vers Google sont présents', async ({ page }) => {
         await expect(page.locator('#avis .avis-meter-score')).toHaveText('5,0');
-        await expect(page.locator('#avis .avis-meter-count')).toContainText('51 avis vérifiés');
+        await expect(page.locator('#avis .avis-meter-count')).toContainText('58 avis vérifiés');
         const all = page.locator('#avis .avis-cta').first();
         await expect(all).toContainText('Voir tous les avis');
         await expect(all).toHaveAttribute('href', /google\.com\/search/);
         const leave = page.locator('#avis .avis-cta-primary');
         await expect(leave).toContainText('Laisser mon avis');
         await expect(leave).toHaveAttribute('href', 'https://g.page/r/Cd-M3iSxzhgcEBM/review');
+    });
+
+    test('l\'avis mis en avant reste affiché quand on change d\'avis', async ({ page }) => {
+        const vedette = page.locator('#avis .avis-vedette');
+        await expect(vedette).toHaveCount(1);
+        await expect(vedette).toContainText('Nicolas Covy');
+        await page.locator('#avis .avis-next').click();
+        await expect(vedette).toBeVisible();
     });
 
     test('la photo a un texte alternatif', async ({ page }) => {
